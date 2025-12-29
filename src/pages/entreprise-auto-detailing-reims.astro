@@ -1,0 +1,155 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+<BaseLayout title="Auto Detailing Reims - Centre de rénovation automobile" description="Découvrez Auto Detailing Reims, centre officiel XPEL, Gtechniq et RestorFX. Spécialistes de la protection et rénovation automobile haut de gamme à Reims.">
+
+  <section class="hero" style="background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('/upload/bg_02_c.jpg.webp') center/cover;">
+    <div class="hero-content">
+      <h1>L'entreprise Auto Detailing Reims</h1>
+      <p>Centre officiel XPEL, Gtechniq et RestorFX</p>
+    </div>
+  </section>
+
+  <section class="content">
+    <div class="container">
+      <div class="intro-text">
+        <p><strong>Auto Detailing Reims</strong> est un centre de rénovation et protection automobile haut de gamme situé à Reims, dans la Marne (51). À seulement 45 minutes de Paris en TGV, nous accueillons une clientèle exigeante de toute la région Grand Est et d'Île-de-France.</p>
+        <p>Notre équipe de professionnels passionnés met son expertise au service de votre véhicule pour lui offrir les meilleurs soins et protections disponibles sur le marché.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="certifications alt">
+    <div class="container">
+      <h2>Nos certifications officielles</h2>
+      <div class="certif-grid">
+        <div class="certif-item">
+          <img src="/upload/badge-xpel-350x280.webp" alt="Centre agréé XPEL" loading="lazy">
+          <h3>XPEL</h3>
+          <p>Films de protection carrosserie et vitres teintées</p>
+        </div>
+        <div class="certif-item">
+          <img src="/upload/badge-gtechniq-350x280.webp" alt="Centre agréé Gtechniq" loading="lazy">
+          <h3>Gtechniq</h3>
+          <p>Traitements céramique professionnels</p>
+        </div>
+        <div class="certif-item">
+          <img src="/upload/badge-restorfx-350x280.webp" alt="Centre agréé RestorFX" loading="lazy">
+          <h3>RestorFX</h3>
+          <p>Rénovation de peinture sans reprise</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="values">
+    <div class="container">
+      <h2>Nos valeurs</h2>
+      <div class="values-grid">
+        <div class="value-item">
+          <span class="icon">🎯</span>
+          <h3>Excellence</h3>
+          <p>Nous utilisons uniquement des produits professionnels de qualité supérieure et appliquons des techniques éprouvées.</p>
+        </div>
+        <div class="value-item">
+          <span class="icon">🤝</span>
+          <h3>Conseil</h3>
+          <p>Nous prenons le temps d'écouter vos besoins et de vous conseiller la solution la plus adaptée à votre véhicule.</p>
+        </div>
+        <div class="value-item">
+          <span class="icon">✨</span>
+          <h3>Passion</h3>
+          <p>Chaque véhicule est traité avec le même soin et la même attention aux détails, quelle que soit sa marque.</p>
+        </div>
+        <div class="value-item">
+          <span class="icon">🛡️</span>
+          <h3>Garantie</h3>
+          <p>Tous nos traitements sont garantis. Nous nous engageons sur la qualité et la durabilité de nos prestations.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact-info alt">
+    <div class="container">
+      <h2>Nous trouver</h2>
+      <div class="contact-grid">
+        <div class="contact-details">
+          <h3>📍 Adresse</h3>
+          <p>Auto Detailing Reims<br>51100 Reims<br>France</p>
+          
+          <h3>📞 Téléphone</h3>
+          <p><a href="tel:+33326406332">03 26 40 63 32</a></p>
+          
+          <h3>✉️ Email</h3>
+          <p><a href="mailto:contact@autodetailingreims.com">contact@autodetailingreims.com</a></p>
+          
+          <h3>🕐 Horaires</h3>
+          <p>Lundi - Vendredi : 9h - 18h<br>Samedi : Sur rendez-vous</p>
+        </div>
+        <div class="contact-map">
+          <p>À 45 minutes de Paris en TGV, nous sommes facilement accessibles depuis toute la région Grand Est et l'Île-de-France.</p>
+          <a href="https://maps.google.com/?q=Auto+Detailing+Reims" target="_blank" class="btn btn-primary">📍 Voir sur Google Maps</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-section">
+    <div class="container">
+      <h2>Prêt à confier votre véhicule à nos experts ?</h2>
+      <p>Contactez-nous pour un devis personnalisé</p>
+      <div class="cta-buttons">
+        <a href="tel:+33326406332" class="btn btn-primary">📞 03 26 40 63 32</a>
+        <a href="mailto:contact@autodetailingreims.com" class="btn btn-secondary">✉️ Nous contacter</a>
+      </div>
+    </div>
+  </section>
+
+</BaseLayout>
+
+<style>
+  .hero { min-height: 400px; display: flex; align-items: center; justify-content: center; text-align: center; color: white; }
+  .hero h1 { font-size: 2.5rem; margin-bottom: 1rem; }
+  .hero p { font-size: 1.25rem; opacity: 0.9; }
+  .container { max-width: 1100px; margin: 0 auto; padding: 0 1.5rem; }
+  .content, .certifications, .values, .contact-info, .cta-section { padding: 4rem 0; }
+  .alt { background: #f5f5f5; }
+  .intro-text { text-align: center; max-width: 800px; margin: 0 auto; }
+  .intro-text p { font-size: 1.1rem; line-height: 1.8; margin-bottom: 1.5rem; }
+  
+  .certifications h2, .values h2, .contact-info h2 { text-align: center; margin-bottom: 2rem; }
+  .certif-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; }
+  .certif-item { background: white; padding: 2rem; border-radius: 12px; text-align: center; box-shadow: 0 4px 15px rgba(0,0,0,0.08); }
+  .certif-item img { max-width: 150px; height: auto; margin-bottom: 1rem; }
+  .certif-item h3 { font-size: 1.3rem; margin-bottom: 0.5rem; }
+  .certif-item p { color: #666; }
+  
+  .values-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; }
+  .value-item { text-align: center; padding: 1.5rem; }
+  .value-item .icon { font-size: 2.5rem; display: block; margin-bottom: 1rem; }
+  .value-item h3 { margin-bottom: 0.5rem; }
+  .value-item p { font-size: 0.9rem; color: #555; }
+  
+  .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: start; }
+  .contact-details h3 { font-size: 1.1rem; margin: 1.5rem 0 0.5rem; }
+  .contact-details h3:first-child { margin-top: 0; }
+  .contact-details a { color: #dc2626; text-decoration: none; }
+  .contact-map { background: white; padding: 2rem; border-radius: 12px; text-align: center; }
+  .contact-map p { margin-bottom: 1.5rem; }
+  
+  .cta-section { background: #111; color: white; text-align: center; }
+  .cta-section h2 { margin-bottom: 1rem; }
+  .cta-section p { margin-bottom: 2rem; opacity: 0.9; }
+  .cta-buttons { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
+  .btn { display: inline-block; padding: 1rem 2rem; border-radius: 8px; font-weight: 600; text-decoration: none; }
+  .btn-primary { background: #dc2626; color: white; }
+  .btn-secondary { background: white; color: #111; }
+  
+  @media (max-width: 768px) {
+    .certif-grid { grid-template-columns: 1fr; }
+    .values-grid { grid-template-columns: repeat(2, 1fr); }
+    .contact-grid { grid-template-columns: 1fr; }
+    .hero h1 { font-size: 1.8rem; }
+  }
+</style>

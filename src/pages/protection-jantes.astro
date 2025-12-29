@@ -1,0 +1,92 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+<BaseLayout title="Protection de jantes AlloyGator Reims" description="Installation de protections de jantes AlloyGator à Reims. Protégez vos jantes des trottoirs et chocs. Disponible en plusieurs couleurs.">
+
+  <section class="hero" style="background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('/upload/protection-de-jantes-alloygator-bandeau-3666.webp') center/cover;">
+    <div class="hero-content">
+      <h1>Protection de jantes AlloyGator</h1>
+      <p>Protégez vos jantes des trottoirs et chocs</p>
+    </div>
+  </section>
+
+  <section class="content">
+    <div class="container">
+      <div class="intro-text">
+        <p>Les <strong>protections de jantes AlloyGator</strong> sont des profils en nylon haute résistance qui se fixent sur le rebord de vos jantes. Ils absorbent les chocs contre les trottoirs et protègent vos jantes des rayures et dommages.</p>
+        <p>Solution idéale pour préserver l'esthétique de vos jantes, notamment les jantes alliage de grande taille.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="features alt">
+    <div class="container">
+      <div class="two-columns">
+        <div class="column-text">
+          <h2>Avantages AlloyGator</h2>
+          <ul>
+            <li><strong>Protection efficace :</strong> Absorbe les chocs contre les trottoirs</li>
+            <li><strong>Esthétique :</strong> Discret ou coloré selon vos goûts</li>
+            <li><strong>Universel :</strong> Compatible toutes jantes 13" à 24"</li>
+            <li><strong>Durable :</strong> Nylon haute résistance</li>
+            <li><strong>Réversible :</strong> Se retire sans trace</li>
+          </ul>
+        </div>
+        <div class="column-image">
+          <img src="/upload/protection-de-jante-alloygator-exemple-3665.webp" alt="Protection AlloyGator installée" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="colors">
+    <div class="container">
+      <h2>Couleurs disponibles</h2>
+      <p class="colors-intro">AlloyGator est disponible en plusieurs coloris pour s'adapter à votre véhicule :</p>
+      <div class="colors-list">
+        <span>Noir</span><span>Argent</span><span>Gris</span><span>Rouge</span>
+        <span>Bleu</span><span>Jaune</span><span>Vert</span><span>Orange</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-section">
+    <div class="container">
+      <h2>Protégez vos jantes</h2>
+      <p>Demandez un devis pour l'installation AlloyGator sur votre véhicule</p>
+      <div class="cta-buttons">
+        <a href="tel:+33326406332" class="btn btn-primary">📞 03 26 40 63 32</a>
+        <a href="mailto:contact@autodetailingreims.com" class="btn btn-secondary">✉️ Nous contacter</a>
+      </div>
+    </div>
+  </section>
+
+</BaseLayout>
+
+<style>
+  .hero { min-height: 400px; display: flex; align-items: center; justify-content: center; text-align: center; color: white; }
+  .hero h1 { font-size: 2.5rem; margin-bottom: 1rem; }
+  .hero p { font-size: 1.25rem; opacity: 0.9; }
+  .container { max-width: 1100px; margin: 0 auto; padding: 0 1.5rem; }
+  .content, .features, .colors, .cta-section { padding: 4rem 0; }
+  .alt { background: #f5f5f5; }
+  .intro-text { text-align: center; max-width: 800px; margin: 0 auto; }
+  .intro-text p { font-size: 1.1rem; line-height: 1.8; margin-bottom: 1.5rem; }
+  .two-columns { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: center; }
+  .column-text h2 { font-size: 1.8rem; margin-bottom: 1rem; color: #111; }
+  .column-text ul { margin: 1rem 0; padding-left: 1.5rem; }
+  .column-text li { margin-bottom: 0.75rem; line-height: 1.6; }
+  .column-image img { width: 100%; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.15); }
+  .colors h2 { text-align: center; margin-bottom: 1rem; }
+  .colors-intro { text-align: center; margin-bottom: 1.5rem; }
+  .colors-list { display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem; }
+  .colors-list span { background: #f5f5f5; padding: 0.75rem 1.5rem; border-radius: 25px; font-weight: 500; }
+  .cta-section { background: #111; color: white; text-align: center; }
+  .cta-section h2 { margin-bottom: 1rem; }
+  .cta-section p { margin-bottom: 2rem; opacity: 0.9; }
+  .cta-buttons { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
+  .btn { display: inline-block; padding: 1rem 2rem; border-radius: 8px; font-weight: 600; text-decoration: none; }
+  .btn-primary { background: #dc2626; color: white; }
+  .btn-secondary { background: white; color: #111; }
+  @media (max-width: 768px) { .two-columns { grid-template-columns: 1fr; } .hero h1 { font-size: 1.8rem; } }
+</style>

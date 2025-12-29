@@ -1,0 +1,103 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+<BaseLayout title="Dalles de garage Swisstrax Reims" description="Installation de dalles de sol Swisstrax pour garage. Dalles clipsables haute résistance pour ateliers et garages. Vente et pose à Reims.">
+
+  <section class="hero" style="background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('/upload/dalles-de-sol-swisstrax-2-3671.webp') center/cover;">
+    <div class="hero-content">
+      <h1>Dalles de garage Swisstrax</h1>
+      <p>Transformez votre garage en espace haut de gamme</p>
+    </div>
+  </section>
+
+  <section class="content">
+    <div class="container">
+      <div class="intro-text">
+        <p>Les dalles <strong>Swisstrax</strong> sont la référence mondiale des revêtements de sol modulaires pour garages et ateliers. Fabriquées en polypropylène haute résistance, elles transforment instantanément votre garage en un espace propre, esthétique et fonctionnel.</p>
+        <p><strong>Auto Detailing Reims</strong> vous propose la vente et l'installation de dalles Swisstrax pour votre garage ou showroom.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="features alt">
+    <div class="container">
+      <div class="two-columns">
+        <div class="column-text">
+          <h2>Avantages des dalles Swisstrax</h2>
+          <ul>
+            <li><strong>Installation facile :</strong> Système clipsable sans colle ni outil</li>
+            <li><strong>Haute résistance :</strong> Supporte le poids des véhicules</li>
+            <li><strong>Résistant aux produits chimiques :</strong> Huiles, essence, liquides de frein</li>
+            <li><strong>Drainage intégré :</strong> L'eau s'écoule sous les dalles</li>
+            <li><strong>Personnalisable :</strong> Large choix de couleurs et motifs</li>
+            <li><strong>Entretien facile :</strong> Nettoyage simple au jet d'eau</li>
+          </ul>
+        </div>
+        <div class="column-image">
+          <img src="/upload/dalles-de-sol-swisstrax-3-3668.webp" alt="Dalles Swisstrax garage" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="models">
+    <div class="container">
+      <h2>Modèles disponibles</h2>
+      <div class="models-grid">
+        <div class="model-item">
+          <h3>Ribtrax</h3>
+          <p>Design aéré avec drainage optimal. Idéal pour les garages avec passage fréquent.</p>
+        </div>
+        <div class="model-item">
+          <h3>Smoothtrax</h3>
+          <p>Surface lisse et plane. Parfait pour les showrooms et espaces d'exposition.</p>
+        </div>
+        <div class="model-item">
+          <h3>Diamondtrax</h3>
+          <p>Motif diamant antidérapant. Excellente adhérence et look sportif.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-section">
+    <div class="container">
+      <h2>Transformez votre garage</h2>
+      <p>Demandez un devis pour votre projet de sol Swisstrax</p>
+      <div class="cta-buttons">
+        <a href="tel:+33326406332" class="btn btn-primary">📞 03 26 40 63 32</a>
+        <a href="mailto:contact@autodetailingreims.com" class="btn btn-secondary">✉️ Nous contacter</a>
+      </div>
+    </div>
+  </section>
+
+</BaseLayout>
+
+<style>
+  .hero { min-height: 400px; display: flex; align-items: center; justify-content: center; text-align: center; color: white; }
+  .hero h1 { font-size: 2.5rem; margin-bottom: 1rem; }
+  .hero p { font-size: 1.25rem; opacity: 0.9; }
+  .container { max-width: 1100px; margin: 0 auto; padding: 0 1.5rem; }
+  .content, .features, .models, .cta-section { padding: 4rem 0; }
+  .alt { background: #f5f5f5; }
+  .intro-text { text-align: center; max-width: 800px; margin: 0 auto; }
+  .intro-text p { font-size: 1.1rem; line-height: 1.8; margin-bottom: 1.5rem; }
+  .two-columns { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: center; }
+  .column-text h2 { font-size: 1.8rem; margin-bottom: 1rem; color: #111; }
+  .column-text ul { margin: 1rem 0; padding-left: 1.5rem; }
+  .column-text li { margin-bottom: 0.75rem; line-height: 1.6; }
+  .column-image img { width: 100%; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.15); }
+  .models h2 { text-align: center; margin-bottom: 2rem; }
+  .models-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+  .model-item { background: #f5f5f5; padding: 2rem; border-radius: 12px; text-align: center; }
+  .model-item h3 { font-size: 1.2rem; margin-bottom: 0.5rem; color: #111; }
+  .model-item p { font-size: 0.9rem; color: #666; }
+  .cta-section { background: #111; color: white; text-align: center; }
+  .cta-section h2 { margin-bottom: 1rem; }
+  .cta-section p { margin-bottom: 2rem; opacity: 0.9; }
+  .cta-buttons { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
+  .btn { display: inline-block; padding: 1rem 2rem; border-radius: 8px; font-weight: 600; text-decoration: none; }
+  .btn-primary { background: #dc2626; color: white; }
+  .btn-secondary { background: white; color: #111; }
+  @media (max-width: 768px) { .two-columns, .models-grid { grid-template-columns: 1fr; } .hero h1 { font-size: 1.8rem; } }
+</style>

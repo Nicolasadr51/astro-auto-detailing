@@ -1,0 +1,528 @@
+---
+import YouTubeFacade from "../components/YouTubeFacade.astro";
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout title="Protection et rénovation de carrosserie voiture" description="Centre de rénovation auto et moto, spécialiste de la protection et du detailing. Film PPF XPEL, traitement céramique Gtechniq, RestorFX à Reims.">
+
+  <!-- Hero -->
+  <section class="hero">
+    <img src="/upload/bg_02_c.jpg.webp" srcset="/upload/bg_02_c-mobile.webp 800w, /upload/bg_02_c.jpg.webp 1920w" sizes="100vw" alt="Auto Detailing Reims" class="hero-bg" loading="eager" fetchpriority="high" decoding="async" />
+    <div class="hero-content">
+      <h1>Protection et rénovation de carrosserie automobile</h1>
+    </div>
+  </section>
+
+  <!-- Introduction -->
+  <section class="intro">
+    <p>Spécialisé dans la rénovation esthétique et la protection automobile haut de gamme, <strong>Auto Detailing Reims</strong> propose des prestations sur-mesure et de haute qualité pour nettoyer, embellir, préserver et personnaliser votre voiture.</p>
+    <p>Nos experts vous conseillent sur une large gamme de services : préparation carrosserie, polissage, application de traitement céramique Gtechniq, pose de film de protection carrosserie XPEL, restauration par RestorFX, rénovation de vos cuirs et/ou selleries.</p>
+    <p>Auto Detailing Reims est un <strong>centre officiel XPEL, Gtechniq et RestorFX</strong>. Des marques leaders reconnues dans le monde de la protection et rénovation esthétique automobile. Notre centre de detailing professionnel est situé à Reims (à 45 mins de Paris en train) dans la Marne (51).</p>
+  </section>
+
+  <!-- Badges style Modulo -->
+  <section class="badges">
+    <div class="badge-item">
+      <img src="/upload/autodetailingreims-depuis-2015-2265-400.webp" alt="Depuis 2015" loading="lazy">
+    </div>
+    <div class="badge-item">
+      <img src="/upload/autodetailingreims-centre-officiel-xpel-et-gtechniq-2268-400.webp" alt="Centre officiel XPEL et Gtechniq" loading="lazy">
+    </div>
+    <div class="badge-item">
+      <img src="/upload/autodetailingreims-local-2272-400.webp" alt="Notre local" loading="lazy">
+    </div>
+  </section>
+
+  <!-- Film Protection XPEL -->
+  <section class="service-section alt">
+    <div class="container">
+      <div class="service-hero">
+        <img src="/upload/bandeau-film-de-protection-xpel-3651.webp" alt="Film protection XPEL" loading="lazy">
+      </div>
+      <h2 class="service-title">Film de protection carrosserie XPEL</h2>
+      
+      <div class="service-content">
+        <div class="service-left">
+          <h3>Protection optimale et brillance</h3>
+          <p>Développé au départ par l'armée américaine pour préserver les hélicoptères, le film de protection a rapidement trouvé sa place dans le milieu automobile. Le film protection carrosserie est la forme de protection la plus efficace que vous puissiez offrir à votre voiture pour la protéger des impacts, des frottements et des micro-rayures. Auto-réparateur, il permet de conserver un aspect esthétique neuf et sans dommage.</p>
+          
+          <div class="service-image">
+            <img src="/upload/xpel-protection-optimale-et-brillance-2271.webp" alt="Film protection XPEL" loading="lazy">
+          </div>
+        </div>
+        
+        <div class="service-right">
+          <YouTubeFacade videoId="hI4lW8uNRqY" title="XPEL Film Protection" />
+          
+          <div class="advantages">
+            <h4>+ Avantages</h4>
+            <ul>
+              <li>Film transparent hydrophobe</li>
+              <li>Résistant aux frottements et aux débris</li>
+              <li>Résistant aux agressions chimiques et aux UV</li>
+              <li>Film auto-cicatrisant à la micro-rayure</li>
+              <li>Film découpé via une table à découpe</li>
+              <li>Aucun cutter utilisé sur la carrosserie</li>
+              <li>Protection garantie jusqu'à 10 ans</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      
+      <div class="service-cta">
+        <a href="/film-protection-carrosserie/" class="btn-more">EN SAVOIR PLUS</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Traitement Céramique -->
+  <section class="service-section">
+    <div class="container">
+      <div class="service-hero">
+        <img src="/upload/bandeau-protection-ceramique-gtechniq-3652.webp" alt="Traitement céramique Gtechniq" loading="lazy">
+      </div>
+      <h2 class="service-title">Traitement céramique Gtechniq</h2>
+      
+      <div class="service-content">
+        <div class="service-left">
+          <h3>Protection hydrophobe et brillance</h3>
+          <p>Développé à la base pour l'aérospatial, le traitement céramique voiture est aujourd'hui une innovation technologique utilisée pour protéger la carrosserie d'un véhicule. Grâce à la nanotechnologie, le traitement céramique se lie au vernis d'origine et forme une seconde couche, extrêmement lisse et dure en remplacement du vernis. Elle offre une résistance inégalée à la carrosserie contre diverses agressions.</p>
+          
+          <div class="service-image">
+            <img src="/upload/gtechniq-protection-hydrophobe-et-brillance-2266.webp" alt="Gtechniq céramique" loading="lazy">
+          </div>
+        </div>
+        
+        <div class="service-right">
+          <YouTubeFacade videoId="ZHMd__do41M" title="Gtechniq Ceramic" />
+          
+          <div class="advantages">
+            <h4>+ Avantages</h4>
+            <ul>
+              <li>Brillance extrême et effet hydrophobe intense</li>
+              <li>Renforce la résistance aux micro-rayures</li>
+              <li>Protège des fientes d'oiseaux et des insectes</li>
+              <li>Facilite grandement les entretiens réguliers</li>
+              <li>Renforce la résistance aux UV et à l'oxydation</li>
+              <li>Protection garantie jusqu'à 9 ans</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      
+      <div class="service-cta">
+        <a href="/traitement-ceramique/" class="btn-more">EN SAVOIR PLUS</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- RestorFX -->
+  <section class="service-section alt">
+    <div class="container">
+      <div class="service-hero">
+        <img src="/upload/bandeau-renovation-restorfx-3653.webp" alt="Rénovation RestorFX" loading="lazy">
+      </div>
+      <h2 class="service-title">Rénovation par RestorFX</h2>
+      
+      <div class="service-content">
+        <div class="service-left">
+          <h3>Restauration permanente et brillance</h3>
+          <p>Le RestorFX Automotive Refinishing System est une solution de réparation de peinture permanente. Ce processus révolutionnaire traite des problèmes sous-jacents au vernis. Il élimine et atténue jusqu'à 99% des imperfections du vernis. Il retire les micro-rayures, les éraflures et les coups sur la carrosserie pour retrouver une finition extrêmement brillante et sans défauts.</p>
+          
+          <div class="service-image">
+            <img src="/upload/restor-fx-renovation-permanente-et-brillance-2270.webp" alt="RestorFX" loading="lazy">
+          </div>
+        </div>
+        
+        <div class="service-right">
+          <YouTubeFacade videoId="UvqOZHumTr8" title="RestorFX" />
+          
+          <div class="advantages">
+            <h4>+ Avantages</h4>
+            <ul>
+              <li>Donne un aspect neuf au véhicule</li>
+              <li>Idéal pour rénover une voiture d'occasion</li>
+              <li>Elimine les rayures, la décoloration et l'oxydation</li>
+              <li>Corrige en conservant la peinture d'origine</li>
+              <li>Redonne de la brillance</li>
+              <li>Sans danger pour l'environnement</li>
+              <li>Moins coûteux qu'une peinture neuve</li>
+              <li>Tenue garantie à vie</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      
+      <div class="service-cta">
+        <a href="/renovation-carrosserie-RestorFX/" class="btn-more">EN SAVOIR PLUS</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Vitres teintées -->
+  <section class="service-section">
+    <div class="container">
+      <div class="service-hero">
+        <img src="/upload/xpel-vitres-teintees-bandeau-3661.webp" alt="Vitres teintées XPEL" loading="lazy">
+      </div>
+      <h2 class="service-title">Film vitres teintées XPEL</h2>
+      
+      <div class="service-content">
+        <div class="service-left">
+          <h3>Des protections solaires résistantes aux UV</h3>
+          <p>XPEL offre une gamme complète de films pour teinter les vitres de votre véhicule. Cette marque est reconnue pour la qualité supérieure et la durabilité de ses films. Que vous cherchiez à améliorer l'esthétique de votre véhicule, à augmenter votre intimité, à réduire la chaleur et l'éblouissement ou à protéger l'intérieur de votre véhicule contre les rayons UV nocifs, nous avons différents types de films teintés.</p>
+          
+          <div class="service-image">
+            <img src="/upload/xpel-vitres-teintees-exemple-3662.webp" alt="Vitres teintées Audi RS3" loading="lazy">
+          </div>
+        </div>
+        
+        <div class="service-right">
+          <YouTubeFacade videoId="hI4lW8uNRqY" title="Vitres teintées XPEL" />
+          
+          <div class="advantages">
+            <h4>+ Avantages</h4>
+            <ul>
+              <li>Réduit la chaleur à l'intérieur du véhicule</li>
+              <li>Protège des rayons UV nocifs</li>
+              <li>Augmente l'intimité selon le niveau de teinte</li>
+              <li>Réduit l'éblouissement du soleil et des phares</li>
+              <li>Améliore le confort de conduite</li>
+              <li>Protège en cas de bris de verre</li>
+              <li>Donne un look plus sportif</li>
+              <li>Protection longue durée</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      
+      <div class="service-cta">
+        <a href="/vitre-teinte/" class="btn-more">EN SAVOIR PLUS</a>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Covering -->
+  <section class="service-section alt">
+    <div class="container">
+      <div class="service-banner">
+        <img src="/upload/covering-voiture-reims-bandeau-3676.webp" alt="Covering voiture Lamborghini" width="1200" height="400" loading="lazy">
+      </div>
+      <h2 class="service-title">Covering pour auto et moto</h2>
+      <div class="service-content">
+        <div class="service-left">
+          <h3>Personnalisation sur mesure auto et moto</h3>
+          <p>Auto Detailing Reims est en mesure de personnaliser selon votre convenance, n'importe quels éléments du réservoir de moto, en passant par les inserts intérieurs de voiture, coques de rétroviseur, jusqu'à la personnalisation d'une carrosserie complète ou d'une moto. Le covering partiel ou total s'applique sur tous supports peints ou vernis.</p>
+          <div class="service-image">
+            <img src="/upload/covering-voiture-reims-3675.webp" alt="Covering orange sur Lamborghini" width="500" height="350" loading="lazy">
+          </div>
+        </div>
+        <div class="service-right">
+          <img src="/upload/covering-avery-dennison-wrapping-3M-wrap-film-3674.webp" alt="Films covering 3M et Avery Dennison" width="500" height="350" loading="lazy" style="border-radius: 8px; box-shadow: 0 4px 20px rgba(0,0,0,0.1);">
+          <div class="advantages">
+            <h4>+ Avantages</h4>
+            <ul>
+              <li>Modifie l'apparence du véhicule</li>
+              <li>Personnalisation sur mesure</li>
+              <li>Différentes finitions et couleurs au choix</li>
+              <li>Protège des agressions extérieures</li>
+              <li>Possibilité de revenir à l'état initial</li>
+              <li>Durable dans le temps</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="service-cta">
+        <a href="/covering-voiture/" class="btn">En savoir plus</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Film protection habitacle -->
+  <section class="service-section">
+    <div class="container">
+      <div class="service-banner">
+        <img src="/upload/film-protection-habitacle-bandeau-1231.webp" alt="Film protection habitacle XPEL" width="1200" height="400" loading="lazy">
+      </div>
+      <h2 class="service-title">Film de protection habitacle</h2>
+      <div class="service-content">
+        <div class="service-left">
+          <h3>Protégez l'intérieur de votre véhicule</h3>
+          <p>Nous sommes capables d'entretenir et protéger de nombreux éléments qui constituent l'intérieur de votre véhicule tels que les poignées, commandes, garnitures de portes, écrans tactiles, inserts, éléments noir laqué avec la pose d'un film de protection habitacle de la marque XPEL. Ils offrent une protection de haute qualité qui aide à prolonger la durée de vie et l'apparence de l'intérieur de votre véhicule.</p>
+          <div class="service-image">
+            <img src="/upload/protection-interieure-console-centrale.webp" alt="Protection écran tactile Tesla" width="500" height="350" loading="lazy">
+          </div>
+        </div>
+        <div class="service-right">
+          <div class="youtube-facade" data-video-id="Y5fBtAdb218">
+            <img src="https://i.ytimg.com/vi/Y5fBtAdb218/hqdefault.jpg" alt="XPEL Interior" loading="lazy">
+            <button class="play-btn" aria-label="Lire la vidéo">
+              <svg viewBox="0 0 68 48" width="68" height="48">
+                <path d="M66.52,7.74c-0.78-2.93-2.49-5.41-5.42-6.19C55.79,.13,34,0,34,0S12.21,.13,6.9,1.55 C3.97,2.33,2.27,4.81,1.48,7.74C0.06,13.05,0,24,0,24s0.06,10.95,1.48,16.26c0.78,2.93,2.49,5.41,5.42,6.19 C12.21,47.87,34,48,34,48s21.79-0.13,27.1-1.55c2.93-0.78,4.64-3.26,5.42-6.19C67.94,34.95,68,24,68,24S67.94,13.05,66.52,7.74z" fill="#f00"></path>
+                <path d="M 45,24 27,14 27,34" fill="#fff"></path>
+              </svg>
+            </button>
+          </div>
+          <div class="advantages">
+            <h4>+ Avantages</h4>
+            <ul>
+              <li>Contient un agent anti-microbien</li>
+              <li>Application sur de nombreuses surfaces</li>
+              <li>Résiste aux tâches (café, autres liquides, etc)</li>
+              <li>Résiste à l'abrasion et aux déchirures</li>
+              <li>Presque invisible une fois appliqué</li>
+              <li>Film auto-cicatrisant</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="service-cta">
+        <a href="/film-protection-habitacle-XPEL/" class="btn">En savoir plus</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Protection de jantes AlloyGator -->
+  <section class="service-section alt">
+    <div class="container">
+      <h2 class="service-title">Protections de jantes AlloyGator</h2>
+      <div class="service-content">
+        <div class="service-left">
+          <h3>Des protections résistantes aux chocs</h3>
+          <p>Souvent exposées à des rayures ou des impacts, les jantes se retrouvent souvent mises à rude épreuve. Conçu à partir d'un mélange de nylon résistant et pour être intégrées entre le pneu et la jante, les protections de jantes AlloyGator protègent des dommages qui peuvent survenir lors des manœuvres de stationnement.</p>
+          <div class="service-image">
+            <img src="/upload/protection-de-jante-alloygator-exemple-3665.webp" alt="Protection AlloyGator sur jante" width="500" height="350" loading="lazy">
+          </div>
+        </div>
+        <div class="service-right">
+          <div class="youtube-facade" data-video-id="iRx6IrDbu_g">
+            <img src="https://i.ytimg.com/vi/iRx6IrDbu_g/hqdefault.jpg" alt="AlloyGator" loading="lazy">
+            <button class="play-btn" aria-label="Lire la vidéo">
+              <svg viewBox="0 0 68 48" width="68" height="48">
+                <path d="M66.52,7.74c-0.78-2.93-2.49-5.41-5.42-6.19C55.79,.13,34,0,34,0S12.21,.13,6.9,1.55 C3.97,2.33,2.27,4.81,1.48,7.74C0.06,13.05,0,24,0,24s0.06,10.95,1.48,16.26c0.78,2.93,2.49,5.41,5.42,6.19 C12.21,47.87,34,48,34,48s21.79-0.13,27.1-1.55c2.93-0.78,4.64-3.26,5.42-6.19C67.94,34.95,68,24,68,24S67.94,13.05,66.52,7.74z" fill="#f00"></path>
+                <path d="M 45,24 27,14 27,34" fill="#fff"></path>
+              </svg>
+            </button>
+          </div>
+          <div class="advantages">
+            <h4>+ Avantages</h4>
+            <ul>
+              <li>Résiste aux chocs et aux impacts</li>
+              <li>Préserve l'aspect originale du véhicule</li>
+              <li>Personnalise l'apparence de vos jantes</li>
+              <li>Facile d'installation</li>
+              <li>Prolonge la durée de vie de vos jantes</li>
+              <li>Moins coûteux qu'une réparation de jantes</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="service-cta">
+        <a href="/protection-jantes/" class="btn">En savoir plus</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Débosselage sans peinture -->
+  <section class="service-section">
+    <div class="container">
+      <div class="service-banner">
+        <img src="/upload/debosselage-bandeau-3232.webp" alt="Débosselage Porsche GT3" width="1200" height="400" loading="lazy">
+      </div>
+      <h2 class="service-title">Débosselage sans peinture</h2>
+      <div class="service-content">
+        <div class="service-left">
+          <p>Impact de gravillon, coup de portière ou impact de grêle, nous réparons les petites bosses et bosses qui peuvent survenir lors de l'utilisation quotidienne de votre véhicule. Le débosselage sans peinture est une technique qui permet de réparer les bosses sans avoir à repeindre la surface de la carrosserie, ce qui permet de conserver la peinture d'origine du véhicule, de réduire les coûts et le temps de réparation.</p>
+          <div class="service-image">
+            <img src="/upload/debosselage-technicien-3242.webp" alt="Technicien débosselage" width="500" height="350" loading="lazy">
+          </div>
+        </div>
+        <div class="service-right">
+          <img src="/upload/debosselage-tole-3231.webp" alt="Débosselage tôle" width="500" height="350" loading="lazy" style="border-radius: 8px; box-shadow: 0 4px 20px rgba(0,0,0,0.1);">
+          <div class="advantages">
+            <h4>+ Avantages</h4>
+            <ul>
+              <li>Conservation de la peinture d'origine</li>
+              <li>Moins coûteux qu'une peinture neuve</li>
+              <li>Immobilisation courte</li>
+              <li>Méthode de réparation écologique</li>
+              <li>Préserve la valeur du véhicule</li>
+              <li>Répare variété de bosses et impacts</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="service-cta">
+        <a href="/debosselage-sans-peinture/" class="btn">En savoir plus</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Dalles de sol Swisstrax -->
+  <section class="service-section alt">
+    <div class="container">
+      <div class="service-banner">
+        <img src="/upload/swisstrax-dalles-3668.webp" alt="Porsche sur dalles Swisstrax" width="1200" height="400" loading="lazy">
+      </div>
+      <h2 class="service-title">Dalles de sol Swisstrax</h2>
+      <div class="swisstrax-layout">
+        <div class="swisstrax-left">
+          <h3>Personnalisation de votre intérieur</h3>
+          <p>Auto Detailing Reims est revendeur officiel de dalles de sol Swisstrax. Vous pouvez combiner différentes couleurs, mélanger différents styles de carreaux et même ajouter un logo pour personnaliser votre sol et mettre en valeur votre style. Swisstrax est une marque reconnue dans la production de dalles de sol modulables pour une variété d'applications, notamment les garages, les ateliers, les événements sportifs, les expositions et bien d'autres.</p>
+          <img src="/upload/swisstrax-garage-3671.webp" alt="Dalles Swisstrax vertes" class="swisstrax-img-bottom" loading="lazy">
+        </div>
+        <div class="swisstrax-right">
+          <img src="/upload/swisstrax-bandeau-3669.webp" alt="Garage avec dalles Swisstrax" class="swisstrax-img-main" loading="lazy">
+          <div class="advantages">
+            <h4>+ Avantages</h4>
+            <ul>
+              <li>Résiste aux chocs et aux produits chimiques</li>
+              <li>Variété de couleurs et de motifs</li>
+              <li>Personnalise votre intérieur</li>
+              <li>Facile d'installation</li>
+              <li>Surface non poreuse facile à nettoyer</li>
+              <li>Garantie 15 ans</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="service-cta">
+        <a href="/dalle-garage/" class="btn">En savoir plus</a>
+      </div>
+    </div>
+  </section>
+  <!-- Transport de voiture -->
+  <section class="service-section">
+    <div class="container">
+      <h2 class="service-title">Service de convoyage automobile</h2>
+      <div class="service-content-full">
+        <p class="centered-text">Auto Detailing Reims propose un service de convoyage automobile dans toute l'Europe. Nous disposons d'un Trailer Brian James pour transporter votre véhicule neuf, de prestige ou de collection d'un point A à un point B. Que ce soit de votre domicile jusqu'à notre centre de rénovation et protection esthétique automobile ou encore de nos locaux jusqu'au point de livraison après la réalisation du projet.</p>
+        <div class="transport-images">
+          <img src="/upload/convoyage-porsche-2335.webp" alt="Porsche devant le local" loading="lazy">
+          <img src="/upload/convoyage-trailer-2337.webp" alt="Audi dans le trailer" loading="lazy">
+          <img src="/upload/convoyage-local-2336.webp" alt="Porsche bleue dans le local" loading="lazy">
+        </div>
+      </div>
+      <div class="service-cta">
+        <a href="/transport-voiture/" class="btn">En savoir plus</a>
+      </div>
+    </div>
+  </section>
+  <section class="shop-banner">
+    <h2>Nous proposons des prestations sur-mesure et de haute qualité</h2>
+    <a href="/entreprise-auto-detailing-reims/" class="btn">Découvrir l'entreprise</a>
+  </section>
+
+</BaseLayout>
+
+<style>
+  .service-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: start;
+  }
+  
+  .service-left h3 {
+    font-family: 'Questrial', sans-serif;
+    font-size: 1.4rem;
+    color: #333;
+    margin-bottom: 20px;
+    font-weight: 400;
+  }
+  
+  .service-left p {
+    color: #555;
+    text-align: justify;
+    margin-bottom: 20px;
+  }
+  
+  .service-image {
+    margin-top: 20px;
+  }
+  
+  .service-image img {
+    border-radius: 8px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  }
+  
+  .service-right {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+  }
+  
+  .service-banner {
+    margin-bottom: 30px;
+  }
+  
+  .service-banner img {
+    max-height: 400px;
+    object-fit: cover;
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  }
+
+  .service-cta {
+    text-align: center;
+    margin-top: 40px;
+  }
+  
+  @media (max-width: 900px) {
+    .service-content {
+      grid-template-columns: 1fr;
+    }
+  }
+  .advantages h4 {
+    font-family: "Questrial", sans-serif;
+    font-size: 1.3rem;
+    margin-bottom: 15px;
+    color: #333;
+  }
+  
+  .advantages ul {
+    list-style: none;
+    padding: 0;
+  }
+  
+  .advantages li {
+    padding: 8px 0;
+    color: #555;
+    border-bottom: 1px solid #eee;
+  }
+  
+  .service-content-full {
+    text-align: center;
+  }
+  
+  .centered-text {
+    max-width: 900px;
+    margin: 0 auto 40px;
+    color: #555;
+    line-height: 1.8;
+  }
+  
+  .transport-images {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-top: 30px;
+  }
+  
+  .transport-images img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 8px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  }
+  
+  @media (max-width: 768px) {
+    .transport-images {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>

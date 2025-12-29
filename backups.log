@@ -1,0 +1,12 @@
+# Log des backups - Auto Detailing Reims - Site Astro
+# Format: DATE | FICHIER | DESCRIPTION
+
+2024-12-23 12:48 | BaseLayout.astro.bak_20251223_124844 | Version initiale basique
+2024-12-23 17:40 | BaseLayout.astro.bak_20251223_174001 | Ajout styles services
+2024-12-23 17:50 | BaseLayout.astro.bak_20251223_175057 | ?
+2024-12-23 17:55 | BaseLayout.astro.bak_20251223_175523 | ?
+2024-12-23 18:12 | BaseLayout.astro.bak_20251223_181206 | Version complète avec tous les styles
+2024-12-24 06:35 | BaseLayout.astro.bak_20251224_063513 | Version stable avant GSAP
+2024-12-24 15:31 | BaseLayout.astro.bak_20251224_153134 | Tentatives GSAP (problèmes animations)
+2025-12-25 08:12 | bak_20251225_081249 | Version stable 23/12 18:12 - Base de travail propre
+2025-12-25 08:57 | bak_20251225_085713 | Version stable - Styles complets, boutons gold, YouTube OK, espacement OK - Avant GSAP

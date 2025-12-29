@@ -1,0 +1,101 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+<BaseLayout title="Transport de véhicules Reims" description="Service de transport de véhicules sur plateau. Collecte et livraison de voitures pour vos prestations detailing à Reims et environs.">
+
+  <section class="hero" style="background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('/upload/bg_02_c.jpg.webp') center/cover;">
+    <div class="hero-content">
+      <h1>Transport de véhicules</h1>
+      <p>Collecte et livraison de votre véhicule sur plateau</p>
+    </div>
+  </section>
+
+  <section class="content">
+    <div class="container">
+      <div class="intro-text">
+        <p>Pour votre confort, <strong>Auto Detailing Reims</strong> propose un service de <strong>transport de véhicules sur plateau</strong>. Nous venons chercher votre voiture et la livrons après les prestations.</p>
+        <p>Ce service est particulièrement apprécié pour les véhicules de collection, sportifs ou de luxe qui nécessitent une attention particulière lors du transport.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="features alt">
+    <div class="container">
+      <h2>Notre service de transport</h2>
+      <div class="features-grid">
+        <div class="feature-item">
+          <span class="icon">🚚</span>
+          <h3>Transport sur plateau</h3>
+          <p>Véhicule transporté sans rouler, protection maximale</p>
+        </div>
+        <div class="feature-item">
+          <span class="icon">📍</span>
+          <h3>Collecte à domicile</h3>
+          <p>Nous venons chercher votre véhicule où vous le souhaitez</p>
+        </div>
+        <div class="feature-item">
+          <span class="icon">🏠</span>
+          <h3>Livraison</h3>
+          <p>Retour de votre véhicule à l'adresse de votre choix</p>
+        </div>
+        <div class="feature-item">
+          <span class="icon">🛡️</span>
+          <h3>Assuré</h3>
+          <p>Transport couvert par notre assurance professionnelle</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="zones">
+    <div class="container">
+      <h2>Zones desservies</h2>
+      <p class="zones-intro">Nous intervenons dans un rayon de 100 km autour de Reims :</p>
+      <div class="zones-list">
+        <span>Reims</span><span>Épernay</span><span>Châlons-en-Champagne</span>
+        <span>Rethel</span><span>Laon</span><span>Soissons</span>
+        <span>Charleville-Mézières</span><span>Paris (sur devis)</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-section">
+    <div class="container">
+      <h2>Besoin d'un transport ?</h2>
+      <p>Demandez un devis pour la collecte et livraison de votre véhicule</p>
+      <div class="cta-buttons">
+        <a href="tel:+33326406332" class="btn btn-primary">📞 03 26 40 63 32</a>
+        <a href="mailto:contact@autodetailingreims.com" class="btn btn-secondary">✉️ Nous contacter</a>
+      </div>
+    </div>
+  </section>
+
+</BaseLayout>
+
+<style>
+  .hero { min-height: 400px; display: flex; align-items: center; justify-content: center; text-align: center; color: white; }
+  .hero h1 { font-size: 2.5rem; margin-bottom: 1rem; }
+  .hero p { font-size: 1.25rem; opacity: 0.9; }
+  .container { max-width: 1100px; margin: 0 auto; padding: 0 1.5rem; }
+  .content, .features, .zones, .cta-section { padding: 4rem 0; }
+  .alt { background: #f5f5f5; }
+  .intro-text { text-align: center; max-width: 800px; margin: 0 auto; }
+  .intro-text p { font-size: 1.1rem; line-height: 1.8; margin-bottom: 1.5rem; }
+  .features h2, .zones h2 { text-align: center; margin-bottom: 2rem; }
+  .features-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; }
+  .feature-item { background: white; padding: 2rem 1rem; border-radius: 12px; text-align: center; box-shadow: 0 4px 15px rgba(0,0,0,0.08); }
+  .feature-item .icon { font-size: 2.5rem; display: block; margin-bottom: 1rem; }
+  .feature-item h3 { font-size: 1rem; margin-bottom: 0.5rem; }
+  .feature-item p { font-size: 0.85rem; color: #666; }
+  .zones-intro { text-align: center; margin-bottom: 1.5rem; }
+  .zones-list { display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem; }
+  .zones-list span { background: #f5f5f5; padding: 0.75rem 1.5rem; border-radius: 25px; font-weight: 500; }
+  .cta-section { background: #111; color: white; text-align: center; }
+  .cta-section h2 { margin-bottom: 1rem; }
+  .cta-section p { margin-bottom: 2rem; opacity: 0.9; }
+  .cta-buttons { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
+  .btn { display: inline-block; padding: 1rem 2rem; border-radius: 8px; font-weight: 600; text-decoration: none; }
+  .btn-primary { background: #dc2626; color: white; }
+  .btn-secondary { background: white; color: #111; }
+  @media (max-width: 768px) { .features-grid { grid-template-columns: repeat(2, 1fr); } .hero h1 { font-size: 1.8rem; } }
+</style>

@@ -1,0 +1,165 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import YouTubeFacade from '../components/YouTubeFacade.astro';
+---
+<BaseLayout title="Covering voiture Reims" description="Covering automobile à Reims. Total covering, covering partiel, films Avery Dennison et 3M Wrap Film. Personnalisez votre véhicule avec notre centre spécialisé.">
+
+  <section class="hero" style="background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('/upload/covering-voiture-reims-bandeau-3676.webp') center/cover;">
+    <div class="hero-content">
+      <h1>Covering voiture à Reims</h1>
+      <p>Personnalisez votre véhicule avec des films premium Avery Dennison et 3M</p>
+    </div>
+  </section>
+
+  <section class="content">
+    <div class="container">
+      <div class="intro-text">
+        <p>Le <strong>covering automobile</strong> (ou car wrapping) consiste à recouvrir la carrosserie de votre véhicule avec un film adhésif de haute qualité. Cette technique permet de changer l'apparence de votre voiture tout en protégeant la peinture d'origine.</p>
+        <p>Chez <strong>Auto Detailing Reims</strong>, nous utilisons exclusivement des films <strong>Avery Dennison Supreme Wrapping Film</strong> et <strong>3M Wrap Film Series 1080/2080</strong>, reconnus pour leur qualité, leur durabilité et leurs finitions exceptionnelles.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="service-section alt">
+    <div class="container">
+      <div class="two-columns">
+        <div class="column-text">
+          <h2>Total covering</h2>
+          <p>Le total covering consiste à recouvrir l'intégralité de la carrosserie de votre véhicule. Cette option vous permet de :</p>
+          <ul>
+            <li>Changer radicalement la couleur de votre voiture</li>
+            <li>Protéger la peinture d'origine des rayures et UV</li>
+            <li>Augmenter la valeur de revente (peinture préservée)</li>
+            <li>Personnaliser votre véhicule de façon réversible</li>
+          </ul>
+          <p><strong>Durée :</strong> 3 à 5 jours selon le véhicule<br>
+          <strong>Durabilité :</strong> 5 à 7 ans avec un entretien adapté</p>
+        </div>
+        <div class="column-image">
+          <img src="/upload/covering-voiture-reims-3675.webp" alt="Total covering voiture Reims" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="service-section">
+    <div class="container">
+      <div class="two-columns reverse">
+        <div class="column-text">
+          <h2>Covering partiel</h2>
+          <p>Le covering partiel permet de personnaliser des éléments spécifiques de votre véhicule :</p>
+          <ul>
+            <li><strong>Toit :</strong> Effet toit panoramique noir brillant ou mat</li>
+            <li><strong>Rétroviseurs :</strong> Touche sportive avec finition carbone</li>
+            <li><strong>Capot :</strong> Bandes racing ou finition spéciale</li>
+            <li><strong>Bas de caisse et spoilers :</strong> Contraste et protection</li>
+          </ul>
+          <p>Le covering partiel est une solution économique pour personnaliser votre véhicule sans le recouvrir entièrement.</p>
+        </div>
+        <div class="column-image">
+          <img src="/upload/covering-avery-dennison-wrapping-3M-wrap-film-3674.webp" alt="Films Avery Dennison et 3M" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="finitions alt">
+    <div class="container">
+      <h2>Nos finitions disponibles</h2>
+      <div class="finitions-grid">
+        <div class="finition-item">
+          <h3>🎨 Brillant (Gloss)</h3>
+          <p>Finition classique, aspect peinture neuve</p>
+        </div>
+        <div class="finition-item">
+          <h3>🌑 Mat (Matte)</h3>
+          <p>Finition tendance, élégante et discrète</p>
+        </div>
+        <div class="finition-item">
+          <h3>✨ Satiné (Satin)</h3>
+          <p>Entre brillant et mat, reflets subtils</p>
+        </div>
+        <div class="finition-item">
+          <h3>🔲 Carbone</h3>
+          <p>Effet fibre de carbone 3D ou 4D</p>
+        </div>
+        <div class="finition-item">
+          <h3>🪞 Chrome</h3>
+          <p>Effet miroir métallisé</p>
+        </div>
+        <div class="finition-item">
+          <h3>🌈 Flip-Flop</h3>
+          <p>Couleur changeante selon l'angle</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-section">
+    <div class="container">
+      <h2>Demandez votre devis covering</h2>
+      <p>Chaque projet est unique. Contactez-nous pour un devis personnalisé adapté à votre véhicule et vos envies.</p>
+      <div class="cta-buttons">
+        <a href="tel:+33326406332" class="btn btn-primary">📞 03 26 40 63 32</a>
+        <a href="mailto:contact@autodetailingreims.com" class="btn btn-secondary">✉️ Nous contacter</a>
+      </div>
+    </div>
+  </section>
+
+</BaseLayout>
+
+<style>
+  .hero {
+    min-height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+  }
+  .hero h1 { font-size: 2.5rem; margin-bottom: 1rem; }
+  .hero p { font-size: 1.25rem; opacity: 0.9; }
+  
+  .container { max-width: 1100px; margin: 0 auto; padding: 0 1.5rem; }
+  
+  .content, .service-section, .finitions, .cta-section {
+    padding: 4rem 0;
+  }
+  .alt { background: #f5f5f5; }
+  
+  .intro-text { text-align: center; max-width: 800px; margin: 0 auto; }
+  .intro-text p { font-size: 1.1rem; line-height: 1.8; margin-bottom: 1.5rem; }
+  
+  .two-columns { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: center; }
+  .two-columns.reverse { direction: rtl; }
+  .two-columns.reverse > * { direction: ltr; }
+  
+  .column-text h2 { font-size: 1.8rem; margin-bottom: 1rem; color: #111; }
+  .column-text p { line-height: 1.7; margin-bottom: 1rem; }
+  .column-text ul { margin: 1rem 0; padding-left: 1.5rem; }
+  .column-text li { margin-bottom: 0.5rem; }
+  
+  .column-image img { width: 100%; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.15); }
+  
+  .finitions h2 { text-align: center; margin-bottom: 2rem; }
+  .finitions-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+  .finition-item { background: white; padding: 1.5rem; border-radius: 12px; text-align: center; box-shadow: 0 4px 15px rgba(0,0,0,0.08); }
+  .finition-item h3 { font-size: 1.1rem; margin-bottom: 0.5rem; }
+  .finition-item p { font-size: 0.9rem; color: #666; }
+  
+  .cta-section { background: #111; color: white; text-align: center; }
+  .cta-section h2 { margin-bottom: 1rem; }
+  .cta-section p { margin-bottom: 2rem; opacity: 0.9; }
+  .cta-buttons { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
+  .btn { display: inline-block; padding: 1rem 2rem; border-radius: 8px; font-weight: 600; text-decoration: none; transition: transform 0.2s; }
+  .btn:hover { transform: translateY(-2px); }
+  .btn-primary { background: #dc2626; color: white; }
+  .btn-secondary { background: white; color: #111; }
+  
+  @media (max-width: 768px) {
+    .two-columns { grid-template-columns: 1fr; }
+    .two-columns.reverse { direction: ltr; }
+    .finitions-grid { grid-template-columns: repeat(2, 1fr); }
+    .hero h1 { font-size: 1.8rem; }
+  }
+</style>

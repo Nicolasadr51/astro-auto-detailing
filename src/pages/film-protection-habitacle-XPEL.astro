@@ -1,0 +1,101 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+<BaseLayout title="Film protection habitacle XPEL Reims" description="Protection des surfaces intérieures de votre véhicule avec les films XPEL. Écrans, console centrale, seuils de portes. Centre agréé XPEL à Reims.">
+
+  <section class="hero" style="background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('/upload/film-protection-habitacle-exemple-3678.webp') center/cover;">
+    <div class="hero-content">
+      <h1>Film de protection habitacle XPEL</h1>
+      <p>Protégez l'intérieur de votre véhicule</p>
+    </div>
+  </section>
+
+  <section class="content">
+    <div class="container">
+      <div class="intro-text">
+        <p>Les films de protection <strong>XPEL RXTREME</strong> permettent de protéger toutes les surfaces intérieures de votre véhicule : écrans tactiles, console centrale, seuils de portes, plastiques brillants et zones sensibles aux rayures.</p>
+        <p>Ces films transparents et invisibles une fois posés préservent l'aspect neuf de votre habitacle.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="features alt">
+    <div class="container">
+      <h2>Zones protégeables</h2>
+      <div class="features-grid">
+        <div class="feature-item">
+          <span class="icon">📱</span>
+          <h3>Écrans tactiles</h3>
+          <p>Navigation, tableau de bord digital, écrans passagers</p>
+        </div>
+        <div class="feature-item">
+          <span class="icon">🎛️</span>
+          <h3>Console centrale</h3>
+          <p>Plastiques piano black, surfaces brillantes</p>
+        </div>
+        <div class="feature-item">
+          <span class="icon">🚪</span>
+          <h3>Seuils de portes</h3>
+          <p>Protection contre les frottements de chaussures</p>
+        </div>
+        <div class="feature-item">
+          <span class="icon">⚙️</span>
+          <h3>Contours et boutons</h3>
+          <p>Commandes, molettes, accoudoirs</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="benefits">
+    <div class="container">
+      <h2>Avantages du film XPEL intérieur</h2>
+      <ul class="benefits-list">
+        <li><strong>Anti-rayures :</strong> Protection contre les ongles, clés et objets</li>
+        <li><strong>Anti-traces :</strong> Résiste aux traces de doigts</li>
+        <li><strong>Invisible :</strong> Film transparent haute clarté</li>
+        <li><strong>Amovible :</strong> Retrait sans résidu ni dommage</li>
+        <li><strong>Découpe précise :</strong> Kit préconçu pour chaque modèle de véhicule</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="cta-section">
+    <div class="container">
+      <h2>Protégez l'intérieur de votre véhicule</h2>
+      <p>Demandez un devis personnalisé selon votre modèle</p>
+      <div class="cta-buttons">
+        <a href="tel:+33326406332" class="btn btn-primary">📞 03 26 40 63 32</a>
+        <a href="mailto:contact@autodetailingreims.com" class="btn btn-secondary">✉️ Nous contacter</a>
+      </div>
+    </div>
+  </section>
+
+</BaseLayout>
+
+<style>
+  .hero { min-height: 400px; display: flex; align-items: center; justify-content: center; text-align: center; color: white; }
+  .hero h1 { font-size: 2.5rem; margin-bottom: 1rem; }
+  .hero p { font-size: 1.25rem; opacity: 0.9; }
+  .container { max-width: 1100px; margin: 0 auto; padding: 0 1.5rem; }
+  .content, .features, .benefits, .cta-section { padding: 4rem 0; }
+  .alt { background: #f5f5f5; }
+  .intro-text { text-align: center; max-width: 800px; margin: 0 auto; }
+  .intro-text p { font-size: 1.1rem; line-height: 1.8; margin-bottom: 1.5rem; }
+  .features h2, .benefits h2 { text-align: center; margin-bottom: 2rem; }
+  .features-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; }
+  .feature-item { background: white; padding: 2rem 1rem; border-radius: 12px; text-align: center; box-shadow: 0 4px 15px rgba(0,0,0,0.08); }
+  .feature-item .icon { font-size: 2.5rem; display: block; margin-bottom: 1rem; }
+  .feature-item h3 { font-size: 1rem; margin-bottom: 0.5rem; }
+  .feature-item p { font-size: 0.85rem; color: #666; }
+  .benefits-list { max-width: 600px; margin: 0 auto; list-style: none; padding: 0; }
+  .benefits-list li { padding: 1rem; margin-bottom: 0.5rem; background: #f9f9f9; border-radius: 8px; border-left: 4px solid #dc2626; }
+  .cta-section { background: #111; color: white; text-align: center; }
+  .cta-section h2 { margin-bottom: 1rem; }
+  .cta-section p { margin-bottom: 2rem; opacity: 0.9; }
+  .cta-buttons { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
+  .btn { display: inline-block; padding: 1rem 2rem; border-radius: 8px; font-weight: 600; text-decoration: none; }
+  .btn-primary { background: #dc2626; color: white; }
+  .btn-secondary { background: white; color: #111; }
+  @media (max-width: 768px) { .features-grid { grid-template-columns: repeat(2, 1fr); } .hero h1 { font-size: 1.8rem; } }
+</style>

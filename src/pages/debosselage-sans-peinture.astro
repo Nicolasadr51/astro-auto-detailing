@@ -1,0 +1,101 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+<BaseLayout title="Débosselage sans peinture Reims" description="Débosselage sans peinture (DSP) à Reims. Réparation de bosses et grêle sans reprise de peinture. Technique PDR professionnelle.">
+
+  <section class="hero" style="background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('/upload/bg_02_c.jpg.webp') center/cover;">
+    <div class="hero-content">
+      <h1>Débosselage sans peinture</h1>
+      <p>Réparation de bosses sans altérer la peinture d'origine</p>
+    </div>
+  </section>
+
+  <section class="content">
+    <div class="container">
+      <div class="intro-text">
+        <p>Le <strong>débosselage sans peinture</strong> (DSP ou PDR - Paintless Dent Repair) est une technique de réparation qui permet de supprimer les bosses et enfoncements de carrosserie sans avoir à repeindre le véhicule.</p>
+        <p>Cette méthode préserve la peinture d'origine et la valeur de votre véhicule tout en offrant un résultat invisible.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="features alt">
+    <div class="container">
+      <h2>Applications du débosselage sans peinture</h2>
+      <div class="features-grid">
+        <div class="feature-item">
+          <span class="icon">🌧️</span>
+          <h3>Dégâts de grêle</h3>
+          <p>Suppression des multiples impacts causés par la grêle</p>
+        </div>
+        <div class="feature-item">
+          <span class="icon">🚗</span>
+          <h3>Coups de portière</h3>
+          <p>Réparation des bosses de parking</p>
+        </div>
+        <div class="feature-item">
+          <span class="icon">⚽</span>
+          <h3>Petits chocs</h3>
+          <p>Enfoncements mineurs sans dommage à la peinture</p>
+        </div>
+        <div class="feature-item">
+          <span class="icon">✨</span>
+          <h3>Plis légers</h3>
+          <p>Déformations superficielles de tôle</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="benefits">
+    <div class="container">
+      <h2>Avantages de la technique</h2>
+      <ul class="benefits-list">
+        <li><strong>Peinture préservée :</strong> Aucune retouche ni reprise de peinture</li>
+        <li><strong>Rapidité :</strong> Intervention en quelques heures</li>
+        <li><strong>Économique :</strong> Moins coûteux qu'une réparation traditionnelle</li>
+        <li><strong>Valeur préservée :</strong> Pas d'historique de réparation carrosserie</li>
+        <li><strong>Écologique :</strong> Pas de produits chimiques ni de déchets</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="cta-section">
+    <div class="container">
+      <h2>Une bosse à réparer ?</h2>
+      <p>Contactez-nous pour évaluer si votre véhicule est éligible au débosselage sans peinture</p>
+      <div class="cta-buttons">
+        <a href="tel:+33326406332" class="btn btn-primary">📞 03 26 40 63 32</a>
+        <a href="mailto:contact@autodetailingreims.com" class="btn btn-secondary">✉️ Nous contacter</a>
+      </div>
+    </div>
+  </section>
+
+</BaseLayout>
+
+<style>
+  .hero { min-height: 400px; display: flex; align-items: center; justify-content: center; text-align: center; color: white; }
+  .hero h1 { font-size: 2.5rem; margin-bottom: 1rem; }
+  .hero p { font-size: 1.25rem; opacity: 0.9; }
+  .container { max-width: 1100px; margin: 0 auto; padding: 0 1.5rem; }
+  .content, .features, .benefits, .cta-section { padding: 4rem 0; }
+  .alt { background: #f5f5f5; }
+  .intro-text { text-align: center; max-width: 800px; margin: 0 auto; }
+  .intro-text p { font-size: 1.1rem; line-height: 1.8; margin-bottom: 1.5rem; }
+  .features h2, .benefits h2 { text-align: center; margin-bottom: 2rem; }
+  .features-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; }
+  .feature-item { background: white; padding: 2rem 1rem; border-radius: 12px; text-align: center; box-shadow: 0 4px 15px rgba(0,0,0,0.08); }
+  .feature-item .icon { font-size: 2.5rem; display: block; margin-bottom: 1rem; }
+  .feature-item h3 { font-size: 1rem; margin-bottom: 0.5rem; }
+  .feature-item p { font-size: 0.85rem; color: #666; }
+  .benefits-list { max-width: 600px; margin: 0 auto; list-style: none; padding: 0; }
+  .benefits-list li { padding: 1rem; margin-bottom: 0.5rem; background: #f9f9f9; border-radius: 8px; border-left: 4px solid #dc2626; }
+  .cta-section { background: #111; color: white; text-align: center; }
+  .cta-section h2 { margin-bottom: 1rem; }
+  .cta-section p { margin-bottom: 2rem; opacity: 0.9; }
+  .cta-buttons { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
+  .btn { display: inline-block; padding: 1rem 2rem; border-radius: 8px; font-weight: 600; text-decoration: none; }
+  .btn-primary { background: #dc2626; color: white; }
+  .btn-secondary { background: white; color: #111; }
+  @media (max-width: 768px) { .features-grid { grid-template-columns: repeat(2, 1fr); } .hero h1 { font-size: 1.8rem; } }
+</style>

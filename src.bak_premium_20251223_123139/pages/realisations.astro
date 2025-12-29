@@ -1,0 +1,21 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+<BaseLayout title="Nos réalisations" description="Découvrez nos réalisations : film de protection, traitement céramique, covering sur Ferrari, Porsche, Lamborghini, BMW...">
+  <style>
+    .hero { background: #111827; color: white; padding: 4rem 1rem; text-align: center; }
+    .container { max-width: 1100px; margin: 0 auto; padding: 0 1rem; }
+    .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.5rem; padding: 3rem 1rem; }
+    .gallery img { width: 100%; height: 250px; object-fit: cover; border-radius: 8px; }
+    .gallery figcaption { padding: 0.5rem 0; color: #374151; font-size: 0.9rem; }
+  </style>
+  <section class="hero"><h1>Nos réalisations</h1><p>Quelques exemples de nos travaux</p></section>
+  <div class="gallery container">
+    <figure><img src="/images/detailing-film-protection-carrosserie-xpel-ferrari-348-ts-fl-1482.jpg" alt="Ferrari 348 TS" loading="lazy"><figcaption>Ferrari 348 TS - Film PPF XPEL</figcaption></figure>
+    <figure><img src="/images/film-de-protection-Xpel-Stealth-lamborghini-Huracan-Performante-15-1806.jpg" alt="Lamborghini Huracan" loading="lazy"><figcaption>Lamborghini Huracan - XPEL Stealth</figcaption></figure>
+    <figure><img src="/images/detailing-traitement-ceramique-porsche-taycan-cross-tourismo-4-fl-1446.jpg" alt="Porsche Taycan" loading="lazy"><figcaption>Porsche Taycan - Céramique Gtechniq</figcaption></figure>
+    <figure><img src="/images/detailing-et-film-protection-carrosserie-xpel-bmw-m2-competition-a-11-1389.jpg" alt="BMW M2" loading="lazy"><figcaption>BMW M2 Competition - Film PPF</figcaption></figure>
+    <figure><img src="/images/detailing-traitement-ceramique-audi-TT-20-1406.jpg" alt="Audi TT" loading="lazy"><figcaption>Audi TT - Traitement céramique</figcaption></figure>
+    <figure><img src="/images/traitement-ceramique-carrosserie-Porsche-997-Carrera-4S-7-1821.jpg" alt="Porsche 997" loading="lazy"><figcaption>Porsche 997 Carrera 4S - Céramique</figcaption></figure>
+  </div>
+</BaseLayout>

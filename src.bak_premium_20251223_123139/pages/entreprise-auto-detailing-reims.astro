@@ -1,0 +1,26 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+<BaseLayout title="Notre entreprise" description="Auto Detailing Reims : centre de rénovation automobile depuis 2015. 1200m² de locaux sécurisés, équipe passionnée, certifications officielles.">
+  <style>
+    .hero { background: #111827; color: white; padding: 4rem 1rem; text-align: center; }
+    .container { max-width: 900px; margin: 0 auto; padding: 0 1rem; }
+    .content { padding: 3rem 1rem; }
+    .content h2 { color: #111; margin: 2rem 0 1rem; }
+    .content p { color: #374151; margin-bottom: 1rem; }
+    .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; text-align: center; margin: 2rem 0; }
+    .stat-number { font-size: 2.5rem; font-weight: bold; color: #dc2626; }
+  </style>
+  <section class="hero"><h1>Auto Detailing Reims</h1><p>Centre de rénovation et protection automobile haut de gamme</p></section>
+  <div class="content"><div class="container">
+    <div class="stats">
+      <div><div class="stat-number">2015</div><div>Création</div></div>
+      <div><div class="stat-number">1200m²</div><div>Locaux sécurisés</div></div>
+      <div><div class="stat-number">4.9/5</div><div>Avis clients</div></div>
+    </div>
+    <h2>Notre histoire</h2>
+    <p>Fondé en 2015 par des passionnés d'automobile, Auto Detailing Reims est devenu le centre de référence pour la protection et la rénovation de véhicules haut de gamme dans le Grand Est.</p>
+    <h2>Nos certifications</h2>
+    <p>Centre officiel XPEL, accrédité Gtechniq et agréé RestorFX. Nous travaillons exclusivement avec les meilleures marques du marché.</p>
+  </div></div>
+</BaseLayout>

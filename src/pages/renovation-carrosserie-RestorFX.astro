@@ -1,0 +1,49 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout 
+  title="Rénovation carrosserie RestorFX"
+  description="Rénovation permanente de carrosserie RestorFX à Reims. Restaurez l'éclat de votre peinture sans repeindre. Procédé exclusif et garanti."
+>
+  <style>
+    .hero { background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('/images/bandeau-renovation-restorfx-3653.jpg') center/cover; color: white; padding: 5rem 1rem; }
+    .hero h1 { font-size: 2.5rem; margin-bottom: 1rem; }
+    .container { max-width: 900px; margin: 0 auto; padding: 0 1rem; }
+    .content { padding: 3rem 1rem; }
+    .content h2 { color: #111; margin: 2rem 0 1rem; font-size: 1.5rem; }
+    .content p { margin-bottom: 1rem; color: #374151; }
+    .cta-box { background: #111827; color: white; padding: 2rem; border-radius: 12px; text-align: center; margin: 3rem 0; }
+    .btn { display: inline-block; padding: 1rem 2rem; background: #dc2626; color: white; border-radius: 8px; font-weight: bold; text-decoration: none; }
+  </style>
+
+  <section class="hero">
+    <div class="container">
+      <p style="color:#dc2626;font-weight:bold;margin-bottom:0.5rem;">CENTRE AGRÉÉ RESTORFX</p>
+      <h1>Rénovation carrosserie RestorFX</h1>
+      <p style="font-size:1.1rem;opacity:0.9;">Restauration permanente du vernis sans repeindre.</p>
+    </div>
+  </section>
+
+  <div class="content">
+    <div class="container">
+      <h2>Le procédé RestorFX</h2>
+      <p>RestorFX est un procédé unique de rénovation permanente de la carrosserie. Contrairement au polissage traditionnel qui retire de la matière, RestorFX restaure et renforce le vernis d'origine.</p>
+      <p>Cette technologie permet de traiter les micro-rayures, le ternissement et l'oxydation de manière durable, redonnant à votre véhicule son éclat d'origine.</p>
+
+      <h2>Avantages</h2>
+      <ul style="list-style:none;padding:0;">
+        <li style="margin-bottom:0.5rem;">✓ Résultat permanent (pas de re-polissage nécessaire)</li>
+        <li style="margin-bottom:0.5rem;">✓ Renforce le vernis au lieu de l'amincir</li>
+        <li style="margin-bottom:0.5rem;">✓ Élimine micro-rayures et défauts</li>
+        <li style="margin-bottom:0.5rem;">✓ Brillance exceptionnelle et durable</li>
+        <li style="margin-bottom:0.5rem;">✓ Protection contre les UV</li>
+      </ul>
+
+      <div class="cta-box">
+        <h3>Intéressé par ce service ?</h3>
+        <a href="tel:+33326406332" class="btn">03 26 40 63 32</a>
+      </div>
+    </div>
+  </div>
+</BaseLayout>
