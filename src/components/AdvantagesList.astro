@@ -1,0 +1,56 @@
+---
+interface Props {
+    items: string[];
+}
+
+const { items } = Astro.props;
+---
+
+<div class="advantages">
+    <p class="advantages-title"><strong>+ Avantages</strong></p>
+    <ul>
+        {items.map((item) => <li>{item}</li>)}
+    </ul>
+</div>
+
+<style>
+    .advantages {
+        background: #fff;
+        border-left: 4px solid var(--red);
+        padding: 20px 25px;
+    }
+
+    .advantages-title {
+        color: var(--red);
+        font-size: 1.1rem;
+        margin-bottom: 15px;
+    }
+
+    .advantages ul {
+        padding-left: 0;
+    }
+
+    .advantages li {
+        padding: 8px 0;
+        margin-left: 50px;
+        color: #444;
+        list-style: none;
+        position: relative;
+    }
+
+    .advantages li::before {
+        content: "\2713";
+        position: absolute;
+        left: -25px;
+        color: var(--red);
+        font-weight: bold;
+    }
+
+    :global(.service-section.alt) .advantages {
+        background: #3a3a3a;
+    }
+
+    :global(.service-section.alt) .advantages li {
+        color: #ddd;
+    }
+</style>
