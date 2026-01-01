@@ -1,0 +1,53 @@
+---
+interface Props {
+  target: number;
+  suffix?: string;
+  label: string;
+}
+
+const { target, suffix = "", label } = Astro.props;
+---
+
+<div class="counter-item">
+  <div class="counter-value">
+    <span class="counter-number" data-target={target}>0</span>
+    {suffix && <span class="counter-suffix">{suffix}</span>}
+  </div>
+  <p class="counter-label">{label}</p>
+</div>
+
+<style>
+  .counter-item {
+    color: #fff;
+    text-align: center;
+  }
+  .counter-value {
+    display: flex;
+    justify-content: center;
+    align-items: baseline;
+    font-family: "Questrial", sans-serif;
+  }
+  .counter-number {
+    font-size: 4rem;
+    font-weight: 700;
+    line-height: 1;
+  }
+  .counter-suffix {
+    font-size: 2.5rem;
+    font-weight: 400;
+  }
+  .counter-label {
+    font-size: 1rem;
+    margin-top: 10px;
+    opacity: 0.9;
+  }
+
+  @media (max-width: 768px) {
+    .counter-number {
+      font-size: 2.5rem;
+    }
+    .counter-suffix {
+      font-size: 1.5rem;
+    }
+  }
+</style>

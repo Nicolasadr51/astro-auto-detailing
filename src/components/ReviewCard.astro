@@ -1,0 +1,193 @@
+---
+/**
+ * Composant ReviewCard - Affiche un avis client avec note en étoiles
+ *
+ * Props :
+ * - authorName : Nom du client (obligatoire)
+ * - rating : Note sur 5 (obligatoire, entre 1 et 5)
+ * - text : Commentaire du client (obligatoire)
+ * - profilePhotoUrl : URL de la photo de profil (optionnel)
+ * - date : Date de l'avis (optionnel, ex: "il y a 2 semaines")
+ */
+
+// On récupère les propriétés passées au composant
+interface Props {
+  authorName: string; // Nom du client
+  rating: number; // Note de 1 à 5
+  text: string; // Commentaire
+  profilePhotoUrl?: string; // Photo de profil (optionnel)
+  date?: string; // Date relative (optionnel)
+}
+
+// Destructuration des props avec valeurs par défaut
+const { authorName, rating, text, profilePhotoUrl, date } = Astro.props;
+
+// On s'assure que la note est entre 1 et 5
+const safeRating = Math.min(5, Math.max(1, Math.round(rating)));
+---
+
+<!-- Carte d'avis client -->
+<article class="review-card">
+  <!-- En-tête avec avatar, nom et étoiles -->
+  <div class="review-header">
+    <!-- Avatar : photo ou première lettre du nom -->
+    <div class="avatar">
+      {
+        profilePhotoUrl ? (
+          <img src={profilePhotoUrl} alt={authorName} loading="lazy" />
+        ) : (
+          authorName.charAt(0).toUpperCase()
+        )
+      }
+    </div>
+
+    <!-- Informations sur l'auteur -->
+    <div class="author-info">
+      <span class="author-name">{authorName}</span>
+      {date && <span class="review-date">{date}</span>}
+    </div>
+
+    <!-- Note en étoiles -->
+    <div
+      class="review-stars"
+      role="img"
+      aria-label={`Note : ${safeRating} étoiles sur 5`}
+    >
+      {/* On crée 5 étoiles, remplies ou vides selon la note */}
+      {
+        [...Array(5)].map((_, i) => (
+          <svg
+            class={`star ${i < safeRating ? "filled" : ""}`}
+            viewBox="0 0 24 24"
+            width="18"
+            height="18"
+            aria-hidden="true"
+          >
+            <path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z" />
+          </svg>
+        ))
+      }
+    </div>
+  </div>
+
+  <!-- Commentaire du client -->
+  <p class="review-text">{text}</p>
+</article>
+
+<style>
+  /* === Carte d'avis === */
+  .review-card {
+    background: #2a2a2a; /* Fond sombre */
+    border-radius: 12px; /* Coins arrondis */
+    padding: 25px; /* Espace intérieur */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3); /* Ombre portée */
+    transition:
+      transform 0.3s ease,
+      box-shadow 0.3s ease; /* Animation au survol */
+  }
+
+  /* Effet au survol de la carte */
+  .review-card:hover {
+    transform: translateY(-5px); /* Légère élévation */
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4); /* Ombre plus prononcée */
+  }
+
+  /* === En-tête de l'avis === */
+  .review-header {
+    display: flex; /* Disposition en ligne */
+    align-items: center; /* Centrage vertical */
+    gap: 12px; /* Espacement entre éléments */
+    margin-bottom: 15px; /* Marge sous l'en-tête */
+    flex-wrap: wrap; /* Retour à la ligne si nécessaire */
+  }
+
+  /* === Avatar du client === */
+  .avatar {
+    width: 45px;
+    height: 45px;
+    background: linear-gradient(135deg, var(--red, #c80000) 0%, #aa0000 100%);
+    color: #fff;
+    border-radius: 50%; /* Cercle parfait */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    font-size: 1.1rem;
+    flex-shrink: 0; /* Ne pas rétrécir */
+    overflow: hidden;
+  }
+
+  /* Photo de profil dans l'avatar */
+  .avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Remplit sans déformer */
+  }
+
+  /* === Informations auteur === */
+  .author-info {
+    flex: 1; /* Prend l'espace disponible */
+    min-width: 100px;
+  }
+
+  /* Nom de l'auteur */
+  .author-name {
+    display: block;
+    font-weight: 600;
+    color: #fff;
+    font-size: 0.95rem;
+  }
+
+  /* Date de l'avis */
+  .review-date {
+    display: block;
+    font-size: 0.8rem;
+    color: #999;
+  }
+
+  /* === Étoiles de notation === */
+  .review-stars {
+    display: flex;
+    gap: 2px; /* Petit espace entre les étoiles */
+  }
+
+  /* Étoile par défaut (vide) */
+  .star {
+    fill: #4a4a4a; /* Gris foncé pour étoile vide */
+  }
+
+  /* Étoile remplie (active) */
+  .star.filled {
+    fill: #ffc107; /* Jaune doré */
+  }
+
+  /* === Texte du commentaire === */
+  .review-text {
+    color: #bbb; /* Gris clair pour le texte */
+    font-size: 0.95rem;
+    line-height: 1.6; /* Interligne confortable */
+    margin: 0;
+    /* Limite le texte à 4 lignes avec "..." si plus long */
+    display: -webkit-box;
+    -webkit-line-clamp: 4;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+
+  /* === Responsive pour mobile === */
+  @media (max-width: 768px) {
+    .review-card {
+      padding: 20px;
+    }
+
+    .review-header {
+      gap: 10px;
+    }
+
+    .avatar {
+      width: 40px;
+      height: 40px;
+      font-size: 1rem;
+    }
+  }
+</style>

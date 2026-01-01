@@ -1,0 +1,907 @@
+---
+// Page Traitement céramique Gtechniq
+// Reconstruite complètement avec le même modèle que film-protection-carrosserie.astro
+import BaseLayout from "../layouts/BaseLayout.astro";
+import FAQSection from "../components/FAQSection.astro";
+import ReviewsSection from "../components/ReviewsSection.astro";
+
+// Metadata SEO
+const title = "Traitement céramique Gtechniq à Reims | Protection carrosserie";
+const description =
+  "Centre accrédité Gtechniq à Reims. Traitement céramique Crystal Serum Ultra pour une protection longue durée de votre carrosserie. Garantie jusqu'à 9 ans.";
+
+// Questions fréquentes sur le traitement céramique
+const faqs = [
+  {
+    question: "Qu'est-ce qu'un traitement céramique automobile ?",
+    answer:
+      "Le traitement céramique est une protection liquide à base de nanoparticules de silice qui se lie chimiquement à la peinture de votre véhicule. Il crée une couche ultra-dure (jusqu'à 10H) qui protège contre les micro-rayures, les UV, les contaminants chimiques et les intempéries. Contrairement aux cires traditionnelles, il dure plusieurs années.",
+  },
+  {
+    question: "Combien de temps dure un traitement céramique Gtechniq ?",
+    answer:
+      "La durée dépend du produit choisi : Crystal Serum Ultra est garanti 9 ans, Crystal Serum Light 5 ans, et EXO V4 2 ans. Avec un entretien adapté, ces protections peuvent durer encore plus longtemps. Nous fournissons un certificat d'authenticité Gtechniq avec chaque traitement.",
+  },
+  {
+    question: "Quelle est la différence entre Crystal Serum Ultra et Light ?",
+    answer:
+      "Crystal Serum Ultra offre une dureté de 10H (la plus élevée du marché) et une garantie de 9 ans. Il ne peut être appliqué que par des centres accrédités Gtechniq. Crystal Serum Light offre 80% des performances avec une dureté de 9H et une garantie de 5 ans, à un tarif plus accessible.",
+  },
+  {
+    question: "Faut-il préparer la carrosserie avant un traitement céramique ?",
+    answer:
+      "Oui, la préparation est essentielle. Nous effectuons un lavage complet, une décontamination (argile, déferrage), un polissage si nécessaire pour éliminer les défauts, puis un dégraissage final. Cette préparation garantit une adhérence optimale du traitement céramique.",
+  },
+  {
+    question: "Le traitement céramique protège-t-il contre les rayures ?",
+    answer:
+      "Le traitement céramique protège efficacement contre les micro-rayures de lavage et l'abrasion légère. Il n'empêche pas les rayures profondes causées par des impacts ou frottements importants. Pour une protection maximale contre les impacts, nous recommandons de combiner céramique + film PPF.",
+  },
+  {
+    question: "Comment entretenir un véhicule traité à la céramique ?",
+    answer:
+      "L'entretien est simplifié grâce à l'effet hydrophobe. Lavez régulièrement avec un shampoing pH neutre, évitez les rouleaux de station de lavage, et utilisez les produits d'entretien Gtechniq recommandés. Nous proposons aussi des forfaits d'entretien annuel pour maintenir les performances.",
+  },
+];
+---
+
+<BaseLayout title={title} description={description}>
+  <!-- Hero Section - même structure que film-protection-carrosserie -->
+  <section class="hero">
+    <div
+      class="hero-bg"
+      style="background-image: url('/img/protection_ceramique/carrosserie_voiture_protection_ceramique_gtechniq_001.jpg.webp');"
+    >
+    </div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-badge">CENTRE ACCRÉDITÉ GTECHNIQ</p>
+      <h1>Traitement céramique</h1>
+      <p class="hero-subtitle">Protection ultime pour votre carrosserie</p>
+    </div>
+  </section>
+
+  <!-- Introduction Section -->
+  <section class="content-section bg-dark">
+    <div class="container">
+      <div class="intro-content">
+        <p class="lead">
+          Développé au départ pour l'aérospatial, le <strong
+            >traitement céramique</strong
+          > est devenu la protection incontournable dans le monde de l'esthétique
+          automobile.
+        </p>
+        <p>
+          Le revêtement céramique crée une couche de protection supérieure qui
+          protège la carrosserie contre : les traces d'eau et de calcaire,
+          l'abrasion, les produits chimiques et les légères rayures.
+        </p>
+        <p>
+          <strong>Auto Detailing Reims</strong> est centre accrédité Gtechniq, marque
+          britannique reconnue pour ses traitements céramiques haute performance utilisés
+          par les plus grands préparateurs automobiles.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Products Grid Section -->
+  <section class="content-section bg-alt" id="produits-gtechniq">
+    <div class="container">
+      <h2 class="section-title">Traitements céramiques Gtechniq</h2>
+      <p class="section-subtitle">
+        Des protections professionnelles avec garantie constructeur
+      </p>
+
+      <div class="products-grid">
+        <!-- Crystal Serum Ultra -->
+        <div class="product-card">
+          <div class="product-image">
+            <img
+              src="/upload/gtechniq-ceramique-crystal-serum-ultra-detailing-carrosserie-voiture-moto-3701.webp"
+              alt="Gtechniq Crystal Serum Ultra"
+              width="400"
+              height="300"
+              loading="lazy"
+            />
+          </div>
+          <div class="product-content">
+            <h3>Crystal Serum Ultra</h3>
+            <p class="product-thickness">Dureté 10H - Garantie 9 ans</p>
+            <p>
+              Le traitement céramique le plus résistant au monde. Sa structure
+              bi-composants offre une protection inégalée.
+            </p>
+            <ul class="product-features">
+              <li>Dureté maximale 10H</li>
+              <li>Résistance chimique pH 2-12</li>
+              <li>Certifié Gtechniq Accredited</li>
+            </ul>
+            <a href="/contact/" class="btn-cta-small">Obtenir un devis</a>
+          </div>
+        </div>
+
+        <!-- Crystal Serum Light -->
+        <div class="product-card">
+          <div class="product-image">
+            <img
+              src="/img/protection_ceramique/gtechniq-ceramique-crystal-serum-light-detailing-carrosserie-voiture-moto-3691.webp"
+              alt="Gtechniq Crystal Serum Light"
+              width="400"
+              height="300"
+              loading="lazy"
+            />
+          </div>
+          <div class="product-content">
+            <h3>Crystal Serum Light</h3>
+            <p class="product-thickness">Dureté 9H - Garantie 5 ans</p>
+            <p>
+              Version grand public offrant 80% des performances du Crystal Serum
+              Ultra à un prix plus accessible.
+            </p>
+            <ul class="product-features">
+              <li>Dureté premium 9H</li>
+              <li>Effet hydrophobe exceptionnel</li>
+              <li>Brillance cristalline</li>
+            </ul>
+            <a href="/contact/" class="btn-cta-small">Obtenir un devis</a>
+          </div>
+        </div>
+
+        <!-- EXO V4 -->
+        <div class="product-card">
+          <div class="product-image">
+            <img
+              src="/img/protection_ceramique/gtechniq-ceramique-exo-v4-detailing-carrosserie-voiture-moto-3695.webp"
+              alt="Gtechniq EXO V4"
+              width="400"
+              height="300"
+              loading="lazy"
+            />
+          </div>
+          <div class="product-content">
+            <h3>EXO V4</h3>
+            <p class="product-thickness">Ultra hydrophobe - Garantie 2 ans</p>
+            <p>
+              Le traitement le plus hydrophobe de la gamme. L'eau perle et
+              glisse instantanément sur la surface.
+            </p>
+            <ul class="product-features">
+              <li>Effet déperlant maximal</li>
+              <li>Auto-nettoyant</li>
+              <li>Compatible PPF</li>
+            </ul>
+            <a href="/contact/" class="btn-cta-small">Obtenir un devis</a>
+          </div>
+        </div>
+
+        <!-- C1 Crystal Lacquer -->
+        <div class="product-card">
+          <div class="product-image">
+            <img
+              src="/img/protection_ceramique/gtechniq-ceramique-c1-lacquer-detailing-carrosserie-voiture-moto-3697.webp"
+              alt="Gtechniq C1 Crystal Lacquer"
+              width="400"
+              height="300"
+              loading="lazy"
+            />
+          </div>
+          <div class="product-content">
+            <h3>C1 Crystal Lacquer</h3>
+            <p class="product-thickness">Vernis céramique - Garantie 2 ans</p>
+            <p>
+              Vernis céramique haute résistance idéal pour une protection
+              économique mais efficace.
+            </p>
+            <ul class="product-features">
+              <li>Application rapide</li>
+              <li>Excellent rapport qualité/prix</li>
+              <li>Brillance profonde</li>
+            </ul>
+            <a href="/contact/" class="btn-cta-small">Obtenir un devis</a>
+          </div>
+        </div>
+
+        <!-- C5 Wheel Armour -->
+        <div class="product-card">
+          <div class="product-image">
+            <img
+              src="/img/protection_ceramique/gtechniq-ceramique-c5-wheel-armour-detailing-carrosserie-voiture-moto-3699.webp"
+              alt="Gtechniq C5 Wheel Armour"
+              width="400"
+              height="300"
+              loading="lazy"
+            />
+          </div>
+          <div class="product-content">
+            <h3>C5 Wheel Armour</h3>
+            <p class="product-thickness">Protection jantes</p>
+            <p>
+              Protection haute température pour jantes. Résiste à 500°C et
+              facilite considérablement le nettoyage.
+            </p>
+            <ul class="product-features">
+              <li>Résiste à 500°C</li>
+              <li>Repousse poussière de frein</li>
+              <li>Nettoyage facilité</li>
+            </ul>
+            <a href="/contact/" class="btn-cta-small">Obtenir un devis</a>
+          </div>
+        </div>
+
+        <!-- C4 Permanent Trim -->
+        <div class="product-card">
+          <div class="product-image">
+            <img
+              src="/img/protection_ceramique/gtechniq-ceramique-c4-permanent-trim-detailing-carrosserie-voiture-moto-3693.webp"
+              alt="Gtechniq C4 Permanent Trim"
+              width="400"
+              height="300"
+              loading="lazy"
+            />
+          </div>
+          <div class="product-content">
+            <h3>C4 Permanent Trim</h3>
+            <p class="product-thickness">Restauration plastiques</p>
+            <p>
+              Restaure et protège durablement les plastiques extérieurs ternis.
+              Effet noir profond garanti 2 ans.
+            </p>
+            <ul class="product-features">
+              <li>Restaure la couleur d'origine</li>
+              <li>Protection UV</li>
+              <li>Effet longue durée</li>
+            </ul>
+            <a href="/contact/" class="btn-cta-small">Obtenir un devis</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Crystal Serum Ultra Detail Section -->
+  <section class="content-section bg-dark product-detail" id="serum-ultra">
+    <div class="container">
+      <div class="two-column-layout">
+        <div class="column-media">
+          <img
+            src="/upload/gtechniq-ceramique-crystal-serum-ultra-detailing-carrosserie-voiture-moto-3701.webp"
+            alt="Application Crystal Serum Ultra sur carrosserie"
+            width="800"
+            height="600"
+            loading="lazy"
+          />
+        </div>
+        <div class="column-text">
+          <h2>Crystal Serum Ultra 10H</h2>
+          <p class="product-subtitle">Le summum de la protection céramique</p>
+          <p>
+            Le <strong>Crystal Serum Ultra</strong> est notre traitement premium,
+            réservé exclusivement aux centres accrédités Gtechniq comme le nôtre.
+            Sa formule bi-composants crée la couche céramique la plus dure du marché.
+          </p>
+          <p>
+            Avec une dureté de 10H et une résistance chimique exceptionnelle (pH
+            2 à 12), il offre une protection sans compromis contre toutes les
+            agressions quotidiennes.
+          </p>
+          <ul class="feature-list">
+            <li>Dureté maximale 10H - la plus élevée du marché</li>
+            <li>Résistance aux produits chimiques jusqu'à pH 12</li>
+            <li>Effet auto-nettoyant et anti-adhérent</li>
+            <li>Brillance cristalline longue durée</li>
+            <li>Certificat d'authenticité Gtechniq</li>
+          </ul>
+          <a href="/contact/" class="btn-cta">Demander un devis</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Crystal Serum Light Detail Section -->
+  <section class="content-section bg-alt product-detail" id="serum-light">
+    <div class="container">
+      <div class="two-column-layout reverse">
+        <div class="column-media">
+          <img
+            src="/img/protection_ceramique/gtechniq-ceramique-crystal-serum-light-detailing-carrosserie-voiture-moto-3691.webp"
+            alt="Crystal Serum Light application"
+            width="800"
+            height="600"
+            loading="lazy"
+          />
+        </div>
+        <div class="column-text">
+          <h2>Crystal Serum Light</h2>
+          <p class="product-subtitle">L'excellence accessible</p>
+          <p>
+            Le <strong>Crystal Serum Light</strong> est la version grand public du
+            Crystal Serum Ultra. Il offre 80% des performances de son grand frère
+            à un prix plus accessible.
+          </p>
+          <p>
+            Avec sa dureté de 9H et son effet hydrophobe remarquable, il
+            constitue un excellent compromis pour ceux qui recherchent une
+            protection professionnelle durable.
+          </p>
+          <ul class="feature-list">
+            <li>Dureté premium 9H</li>
+            <li>Garantie 5 ans</li>
+            <li>Effet hydrophobe exceptionnel</li>
+            <li>Brillance profonde et durable</li>
+            <li>Entretien simplifié</li>
+          </ul>
+          <a href="/contact/" class="btn-cta">Demander un devis</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Maintenance Products Section -->
+  <section class="content-section bg-dark" id="entretien">
+    <div class="container">
+      <h2 class="section-title">Produits d'entretien Gtechniq</h2>
+      <p class="section-subtitle">
+        Prolongez la durée de vie de votre traitement céramique
+      </p>
+
+      <div class="maintenance-grid">
+        <div class="maintenance-card">
+          <img
+            src="/img/protection_ceramique/gtechniq-quick-detailer-qd-spray-entretien-ceramique.webp"
+            alt="Gtechniq Quick Detailer"
+            width="150"
+            height="150"
+            loading="lazy"
+          />
+          <h3>Quick Detailer</h3>
+          <p>
+            Spray d'entretien rapide pour éliminer les traces d'eau et raviver
+            la brillance entre deux lavages.
+          </p>
+        </div>
+
+        <div class="maintenance-card">
+          <img
+            src="/img/protection_ceramique/gtechniq-easy-coat-spray-entretien-ceramique.webp"
+            alt="Gtechniq Easy Coat"
+            width="150"
+            height="150"
+            loading="lazy"
+          />
+          <h3>Easy Coat</h3>
+          <p>
+            Booster hydrophobe à appliquer tous les 3-6 mois pour maintenir
+            l'effet déperlant maximal.
+          </p>
+        </div>
+
+        <div class="maintenance-card">
+          <img
+            src="/img/protection_ceramique/gtechniq-w6-iron-remover-decontaminant-ferreux.webp"
+            alt="Gtechniq W6 Iron Remover"
+            width="150"
+            height="150"
+            loading="lazy"
+          />
+          <h3>W6 Iron Remover</h3>
+          <p>
+            Décontaminant ferreux pour éliminer les particules de frein et
+            autres dépôts métalliques.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <FAQSection faqs={faqs} />
+
+  <!-- Reviews Section -->
+  <ReviewsSection />
+
+  <!-- Related Services Section -->
+  <section class="content-section bg-dark related-services">
+    <div class="container">
+      <h2 class="section-title">Nos autres services de protection</h2>
+      <div class="services-grid">
+        <a href="/film-protection-carrosserie/" class="service-card">
+          <div class="service-icon">🛡️</div>
+          <h3>Film protection PPF XPEL</h3>
+          <p>
+            Protection invisible contre les impacts de gravillons et rayures
+          </p>
+        </a>
+        <a href="/film-protection-habitacle-XPEL/" class="service-card">
+          <div class="service-icon">🚗</div>
+          <h3>Film protection habitacle</h3>
+          <p>Protégez l'intérieur de votre véhicule avec les films XPEL</p>
+        </a>
+        <a href="/renovation-carrosserie-RestorFX/" class="service-card">
+          <div class="service-icon">✨</div>
+          <h3>Rénovation carrosserie RestorFX</h3>
+          <p>Éliminez rayures et imperfections pour une finition parfaite</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="content-section bg-alt cta-section">
+    <div class="container">
+      <div class="cta-content">
+        <h2>Protégez votre investissement</h2>
+        <p>
+          Un traitement céramique Gtechniq prolonge la beauté de votre véhicule
+          pendant des années. Contactez-nous pour un devis personnalisé adapté à
+          vos besoins.
+        </p>
+        <a href="/contact/" class="btn-cta btn-large"
+          >Obtenir un devis gratuit</a
+        >
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  /* Hero Section - identique à film-protection-carrosserie */
+  .hero {
+    position: relative;
+    height: 60vh;
+    min-height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+  }
+
+  .hero-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+  }
+
+  .hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(
+      to bottom,
+      rgba(0, 0, 0, 0.4) 0%,
+      rgba(0, 0, 0, 0.7) 100%
+    );
+  }
+
+  .hero-content {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    color: white;
+    padding: 2rem;
+  }
+
+  .hero-badge {
+    display: inline-block;
+    background: #c41e3a;
+    color: white;
+    padding: 0.5rem 1.5rem;
+    font-weight: 700;
+    font-size: 0.85rem;
+    letter-spacing: 0.05em;
+    margin-bottom: 1rem;
+    border-radius: 4px;
+  }
+
+  .hero h1 {
+    font-family: "Questrial", sans-serif;
+    font-size: clamp(2.5rem, 6vw, 4rem);
+    font-weight: 400;
+    margin-bottom: 1rem;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+  }
+
+  .hero-subtitle {
+    font-size: clamp(1rem, 2.5vw, 1.5rem);
+    opacity: 0.9;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+  }
+
+  /* Content Sections */
+  .content-section {
+    padding: 5rem 0;
+  }
+
+  .bg-dark {
+    background-color: #1a1a1a;
+    color: #f5f5f5;
+  }
+
+  .bg-alt {
+    background-color: #222;
+    color: #f5f5f5;
+  }
+
+  .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+  }
+
+  /* Intro */
+  .intro-content {
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: center;
+  }
+
+  .intro-content .lead {
+    font-size: 1.25rem;
+    line-height: 1.8;
+    margin-bottom: 1.5rem;
+    color: #ddd;
+  }
+
+  .intro-content p {
+    font-size: 1rem;
+    line-height: 1.7;
+    margin-bottom: 1rem;
+    color: #bbb;
+  }
+
+  .intro-content strong {
+    color: #e84c4c;
+  }
+
+  /* Section Title */
+  .section-title {
+    font-family: "Questrial", sans-serif;
+    font-size: 2.5rem;
+    font-weight: 400;
+    text-align: center;
+    margin-bottom: 0.5rem;
+    color: #fff;
+  }
+
+  .section-subtitle {
+    text-align: center;
+    color: #e84c4c;
+    margin-bottom: 3rem;
+    font-size: 1.1rem;
+  }
+
+  /* Products Grid */
+  .products-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 2rem;
+  }
+
+  .product-card {
+    background: #1a1a1a;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease;
+  }
+
+  .product-card:hover {
+    transform: translateY(-5px);
+  }
+
+  .product-image img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+  }
+
+  .product-content {
+    padding: 1.5rem;
+  }
+
+  .product-content h3 {
+    font-family: "Questrial", sans-serif;
+    font-size: 1.4rem;
+    font-weight: 400;
+    margin-bottom: 0.5rem;
+    color: #fff;
+  }
+
+  .product-thickness {
+    color: #e84c4c;
+    font-weight: 600;
+    margin-bottom: 1rem;
+  }
+
+  .product-content p {
+    color: #bbb;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    margin-bottom: 1rem;
+  }
+
+  .product-features {
+    list-style: none;
+    padding: 0;
+    margin: 1rem 0;
+  }
+
+  .product-features li {
+    color: #ddd;
+    padding: 0.3rem 0 0.3rem 1.2rem;
+    position: relative;
+    font-size: 0.9rem;
+  }
+
+  .product-features li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: #e84c4c;
+    font-weight: bold;
+  }
+
+  .btn-cta-small {
+    display: inline-block;
+    background: linear-gradient(135deg, #e84c4c 0%, #c73636 100%);
+    color: white;
+    padding: 0.75rem 1.5rem;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.9rem;
+    transition: all 0.3s ease;
+  }
+
+  .btn-cta-small:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(232, 76, 76, 0.3);
+  }
+
+  /* Product Subtitle */
+  .product-subtitle {
+    color: #e84c4c;
+    font-weight: 600;
+    font-size: 1.1rem;
+    margin-bottom: 1.5rem;
+  }
+
+  /* Two Column Layout */
+  .two-column-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: center;
+  }
+
+  .two-column-layout.reverse {
+    direction: rtl;
+  }
+
+  .two-column-layout.reverse > * {
+    direction: ltr;
+  }
+
+  .column-text h2 {
+    font-family: "Questrial", sans-serif;
+    font-size: 2rem;
+    font-weight: 400;
+    margin-bottom: 0.5rem;
+    color: #fff;
+  }
+
+  .column-text p {
+    font-size: 1rem;
+    line-height: 1.7;
+    margin-bottom: 1rem;
+    color: #bbb;
+  }
+
+  .column-text strong {
+    color: #e84c4c;
+  }
+
+  .column-media img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  }
+
+  .feature-list {
+    list-style: none;
+    padding: 0;
+    margin: 1.5rem 0;
+  }
+
+  .feature-list li {
+    color: #ddd;
+    padding: 0.5rem 0 0.5rem 1.5rem;
+    position: relative;
+  }
+
+  .feature-list li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: #e84c4c;
+    font-weight: bold;
+  }
+
+  /* Maintenance Grid */
+  .maintenance-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    margin-top: 2rem;
+  }
+
+  .maintenance-card {
+    background: #2d2d2d;
+    border-radius: 12px;
+    padding: 2rem;
+    text-align: center;
+    transition: transform 0.3s ease;
+  }
+
+  .maintenance-card:hover {
+    transform: translateY(-5px);
+  }
+
+  .maintenance-card img {
+    width: 120px;
+    height: 120px;
+    object-fit: contain;
+    margin-bottom: 1rem;
+  }
+
+  .maintenance-card h3 {
+    font-family: "Questrial", sans-serif;
+    font-size: 1.2rem;
+    color: #e84c4c;
+    margin-bottom: 0.75rem;
+  }
+
+  .maintenance-card p {
+    color: #aaa;
+    font-size: 0.9rem;
+    line-height: 1.6;
+  }
+
+  /* Button CTA */
+  .btn-cta {
+    display: inline-block;
+    background: linear-gradient(135deg, #e84c4c 0%, #c73636 100%);
+    color: white;
+    padding: 1rem 2rem;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 600;
+    margin-top: 1rem;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(232, 76, 76, 0.3);
+  }
+
+  .btn-cta:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(232, 76, 76, 0.4);
+  }
+
+  .btn-large {
+    padding: 1.25rem 3rem;
+    font-size: 1.1rem;
+  }
+
+  /* CTA Section */
+  .cta-section {
+    text-align: center;
+  }
+
+  .cta-content {
+    max-width: 700px;
+    margin: 0 auto;
+  }
+
+  .cta-content h2 {
+    font-family: "Questrial", sans-serif;
+    font-size: 2.5rem;
+    font-weight: 400;
+    margin-bottom: 1rem;
+  }
+
+  .cta-content p {
+    font-size: 1.1rem;
+    line-height: 1.7;
+    margin-bottom: 2rem;
+    color: #bbb;
+  }
+
+  /* Related Services Section */
+  .related-services {
+    text-align: center;
+  }
+
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    margin-top: 2rem;
+  }
+
+  .service-card {
+    background: #222;
+    padding: 2rem;
+    border-radius: 12px;
+    text-decoration: none;
+    color: #fff;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  }
+
+  .service-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+    background: #2a2a2a;
+  }
+
+  .service-icon {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+  }
+
+  .service-card h3 {
+    font-family: "Questrial", sans-serif;
+    font-size: 1.2rem;
+    font-weight: 400;
+    margin-bottom: 0.75rem;
+    color: #fff;
+  }
+
+  .service-card p {
+    font-size: 0.9rem;
+    color: #aaa;
+    line-height: 1.5;
+  }
+
+  /* Responsive */
+  @media (max-width: 768px) {
+    .hero {
+      height: 50vh;
+    }
+
+    .two-column-layout {
+      grid-template-columns: 1fr;
+      gap: 2rem;
+    }
+
+    .two-column-layout.reverse {
+      direction: ltr;
+    }
+
+    .products-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .maintenance-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .services-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .content-section {
+      padding: 3rem 0;
+    }
+  }
+</style>

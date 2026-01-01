@@ -2,6 +2,47 @@
 import HeroBanner from "../components/HeroBanner.astro";
 import ServiceSection from "../components/ServiceSection.astro";
 import BaseLayout from "../layouts/BaseLayout.astro";
+import Button from "../components/Button.astro";
+import StatCounter from "../components/StatCounter.astro";
+import Badge from "../components/Badge.astro";
+import VideoEmbed from "../components/VideoEmbed.astro";
+import ReviewsSection from "../components/ReviewsSection.astro";
+import FAQSection from "../components/FAQSection.astro";
+
+const faqs = [
+  {
+    question:
+      "Quelle est la différence entre le film PPF et le traitement céramique ?",
+    answer:
+      "Le film PPF (Paint Protection Film) est une protection physique transparente qui absorbe les impacts, rayures et frottements. Le traitement céramique est une protection chimique qui offre un effet hydrophobe, une brillance intense et facilite l'entretien. Les deux peuvent être combinés pour une protection optimale.",
+  },
+  {
+    question: "Combien de temps dure un traitement céramique Gtechniq ?",
+    answer:
+      "Nos traitements céramiques Gtechniq durent entre 5 et 9 ans selon la formule choisie. Gtechniq Crystal Serum Ultra offre la protection la plus longue avec une garantie de 9 ans.",
+  },
+  {
+    question: "Le film PPF XPEL est-il visible sur la carrosserie ?",
+    answer:
+      "Non, le film XPEL est pratiquement invisible une fois posé. Il existe en finition brillante ou mate selon l'aspect de votre véhicule. Seul un œil expert pourra détecter sa présence.",
+  },
+  {
+    question: "Proposez-vous un service de récupération de véhicule ?",
+    answer:
+      "Oui, nous disposons d'un trailer Brian James pour le transport de votre véhicule. Nous pouvons récupérer votre voiture partout en France et en Europe pour la ramener à notre centre de Reims.",
+  },
+  {
+    question:
+      "Combien de temps faut-il prévoir pour une pose de film PPF complète ?",
+    answer:
+      "Une pose de film PPF face avant (capot, pare-chocs, ailes) nécessite généralement 3 à 5 jours de travail. Pour une protection intégrale du véhicule, comptez 7 à 10 jours. Le film est posé avec un gel spécial et doit impérativement sécher avant que le véhicule ne quitte nos ateliers.",
+  },
+  {
+    question: "Êtes-vous certifiés par les marques que vous utilisez ?",
+    answer:
+      "Oui, Auto Detailing Reims est centre officiel agréé XPEL, Gtechniq et RestorFX. Nos techniciens sont formés directement par ces marques leaders du marché.",
+  },
+];
 ---
 
 <BaseLayout
@@ -12,7 +53,6 @@ import BaseLayout from "../layouts/BaseLayout.astro";
   <HeroBanner
     title="Protection et rénovation de carrosserie automobile"
     imageSrc="/upload/bg_02_c.jpg.webp"
-    imageSrcMobile="/upload/bg_02_c-mobile.webp"
   />
 
   <!-- Introduction -->
@@ -42,71 +82,50 @@ import BaseLayout from "../layouts/BaseLayout.astro";
   <section class="counters">
     <div class="container">
       <div class="counters-grid">
-        <div class="counter-item">
-          <span class="counter-number" data-target="10">0</span>
-          <span class="counter-suffix">+</span>
-          <p class="counter-label">Années d'expérience</p>
-        </div>
-        <div class="counter-item">
-          <span class="counter-number" data-target="1500">0</span>
-          <span class="counter-suffix">+</span>
-          <p class="counter-label">Véhicules traités</p>
-        </div>
-        <div class="counter-item">
-          <span class="counter-number" data-target="100">0</span>
-          <span class="counter-suffix">%</span>
-          <p class="counter-label">Clients satisfaits</p>
-        </div>
-        <div class="counter-item">
-          <span class="counter-number" data-target="3">0</span>
-          <span class="counter-suffix"></span>
-          <p class="counter-label">Marques partenaires</p>
-        </div>
+        <StatCounter target={10} suffix="+" label="Années d'expérience" />
+        <StatCounter target={1500} suffix="+" label="Véhicules traités" />
+        <StatCounter target={100} suffix="%" label="Clients satisfaits" />
+        <StatCounter target={3} label="Marques partenaires" />
       </div>
     </div>
   </section>
 
   <!-- Badges -->
   <section class="badges">
-    <div class="badge-item">
-      <img
-        src="/upload/autodetailingreims-depuis-2015-2265-400.webp"
-        alt="Depuis 2015"
-        loading="lazy"
-      />
-    </div>
-    <div class="badge-item">
-      <img
-        src="/upload/autodetailingreims-centre-officiel-xpel-et-gtechniq-2268-400.webp"
-        alt="Centre officiel XPEL et Gtechniq"
-        loading="lazy"
-      />
-    </div>
-    <div class="badge-item">
-      <img
-        src="/upload/autodetailingreims-local-2272-400.webp"
-        alt="Notre local"
-        loading="lazy"
-      />
-    </div>
+    <Badge
+      imageSrc="/upload/autodetailingreims-depuis-2015-2265-400.webp"
+      label="Depuis 2015"
+    />
+    <Badge
+      imageSrc="/upload/autodetailingreims-centre-officiel-xpel-et-gtechniq-2268-400.webp"
+      label="Centre officiel XPEL et Gtechniq"
+    />
+    <Badge
+      imageSrc="/upload/autodetailingreims-local-2272-400.webp"
+      label="Notre local"
+    />
   </section>
 
   <!-- Bandeau boutique parallax -->
   <section class="shop-banner-parallax">
     <img
-      src="/upload/shop-parallax-bg.webp"
+      src="/img/bandeau-shop-autodetailing-reims-v2.jpg.webp"
       alt="Boutique produits detailing"
       class="parallax-bg"
       loading="lazy"
+      decoding="async"
+      sizes="100vw"
     />
     <div class="parallax-overlay"></div>
     <div class="shop-banner-content">
       <h2>Notre boutique<br />de produits de detailing</h2>
-      <a
+      <Button
         href="https://shop.auto-detailing-reims.com"
         target="_blank"
-        class="btn btn-shop">Accéder à la boutique</a
+        variant="shop"
       >
+        Accéder à la boutique
+      </Button>
     </div>
   </section>
 
@@ -281,6 +300,8 @@ import BaseLayout from "../layouts/BaseLayout.astro";
           alt="Porsche sur dalles Swisstrax"
           width="1200"
           height="400"
+          loading="lazy"
+          decoding="async"
         />
       </div>
       <h2 class="service-title">Dalles de sol Swisstrax</h2>
@@ -301,6 +322,8 @@ import BaseLayout from "../layouts/BaseLayout.astro";
             src="/upload/swisstrax-garage-3671.webp"
             alt="Dalles Swisstrax vertes"
             class="swisstrax-img-bottom"
+            loading="lazy"
+            decoding="async"
           />
         </div>
         <div class="swisstrax-right">
@@ -310,6 +333,8 @@ import BaseLayout from "../layouts/BaseLayout.astro";
             width="1200"
             height="400"
             class="swisstrax-img-main"
+            loading="lazy"
+            decoding="async"
           />
           <div class="advantages">
             <p class="advantages-title"><strong>+ Avantages</strong></p>
@@ -325,7 +350,8 @@ import BaseLayout from "../layouts/BaseLayout.astro";
         </div>
       </div>
       <div class="service-cta">
-        <a href="/dalle-garage/" class="btn-more">EN SAVOIR PLUS</a>
+        <Button href="/dalle-garage/" variant="secondary">EN SAVOIR PLUS</Button
+        >
       </div>
     </div>
   </section>
@@ -347,22 +373,39 @@ import BaseLayout from "../layouts/BaseLayout.astro";
           <img
             src="/upload/convoyage-porsche-2335.webp"
             alt="Porsche devant le local"
+            loading="lazy"
+            decoding="async"
+            sizes="(max-width: 768px) 100vw, 33vw"
           />
           <img
             src="/upload/convoyage-trailer-2337.webp"
             alt="Audi dans le trailer"
+            loading="lazy"
+            decoding="async"
+            sizes="(max-width: 768px) 100vw, 33vw"
           />
           <img
             src="/upload/convoyage-local-2336.webp"
             alt="Porsche bleue dans le local"
+            loading="lazy"
+            decoding="async"
+            sizes="(max-width: 768px) 100vw, 33vw"
           />
         </div>
       </div>
       <div class="service-cta">
-        <a href="/transport-voiture/" class="btn-more">EN SAVOIR PLUS</a>
+        <Button href="/transport-voiture/" variant="primary"
+          >EN SAVOIR PLUS</Button
+        >
       </div>
     </div>
   </section>
+
+  <!-- FAQ Section -->
+  <FAQSection faqs={faqs} />
+
+  <!-- Avis Google -->
+  <ReviewsSection />
 </BaseLayout>
 
 <style>

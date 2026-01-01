@@ -1,0 +1,11 @@
+# Robots.txt for Auto Detailing Reims
+# https://www.auto-detailing-reims.com
+
+User-agent: *
+Allow: /
+
+# Disallow API and admin paths
+Disallow: /api/
+
+# Sitemap location
+Sitemap: https://www.auto-detailing-reims.com/sitemap-index.xml

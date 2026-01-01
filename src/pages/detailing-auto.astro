@@ -1,12 +1,21 @@
 ---
-import BaseLayout from '../layouts/BaseLayout.astro';
+import BaseLayout from "../layouts/BaseLayout.astro";
 
 const title = "Le detailing auto c'est quoi ? Présentation de notre activité";
-const description = "Le detailing auto c'est quoi ? Présentation de notre activité de detailer dans notre centre de rénovation et protection Auto Detailing Reims.";
+const description =
+  "Le detailing auto c'est quoi ? Présentation de notre activité de detailer dans notre centre de rénovation et protection Auto Detailing Reims.";
 ---
 
 <BaseLayout title={title} description={description}>
   <section class="hero-page">
+    <img
+      src="/img/streak_04.jpg.webp"
+      alt="Atelier Auto Detailing Reims"
+      class="hero-bg"
+      width="1920"
+      height="1080"
+      fetchpriority="high"
+    />
     <div class="hero-overlay"></div>
     <div class="hero-content">
       <h1>Le detailing auto, c'est quoi ?</h1>
@@ -18,12 +27,39 @@ const description = "Le detailing auto c'est quoi ? Présentation de notre activ
       <div class="two-columns">
         <div class="col-text">
           <h2>Qu'est-ce que le detailing automobile ?</h2>
-          <p>Il existe aujourd'hui de multiples méthodes pour nettoyer et entretenir son véhicule : station de lavage auto, nettoyage voiture au karcher ou encore lavage à la maison à l'aide d'un seau, d'une éponge et de produits bien souvent inadaptés. Des techniques de lavage à éviter puisqu'elles peuvent endommager la peinture de votre voiture. La meilleure méthode pour restaurer ou entretenir une voiture est le detailing.</p>
-          <p>Répandu aux Etat-Unis et en Angleterre, le detailing auto est une prestation fournie par un professionnel, visant à nettoyer et rénover intégralement l'apparence esthétique de votre voiture, intérieur comme extérieur. Le detailing est traduit en français par l'expression de "cosmétique automobile".</p>
-          <p>Il consiste à utiliser un ensemble d'outils (brosses, pinceaux, gants de nettoyage, pads de décontamination, etc.), de techniques et de produits haut de gamme dans le but de redonner au véhicule un aspect neuf. Le detailer est capable d'entretenir et de rénover aussi bien votre véhicule de prestige que votre véhicule du quotidien.</p>
+          <p>
+            Il existe aujourd'hui de multiples méthodes pour nettoyer et
+            entretenir son véhicule : station de lavage auto, nettoyage voiture
+            au karcher ou encore lavage à la maison à l'aide d'un seau, d'une
+            éponge et de produits bien souvent inadaptés. Des techniques de
+            lavage à éviter puisqu'elles peuvent endommager la peinture de votre
+            voiture. La meilleure méthode pour restaurer ou entretenir une
+            voiture est le detailing.
+          </p>
+          <p>
+            Répandu aux Etat-Unis et en Angleterre, le detailing auto est une
+            prestation fournie par un professionnel, visant à nettoyer et
+            rénover intégralement l'apparence esthétique de votre voiture,
+            intérieur comme extérieur. Le detailing est traduit en français par
+            l'expression de "cosmétique automobile".
+          </p>
+          <p>
+            Il consiste à utiliser un ensemble d'outils (brosses, pinceaux,
+            gants de nettoyage, pads de décontamination, etc.), de techniques et
+            de produits haut de gamme dans le but de redonner au véhicule un
+            aspect neuf. Le detailer est capable d'entretenir et de rénover
+            aussi bien votre véhicule de prestige que votre véhicule du
+            quotidien.
+          </p>
         </div>
         <div class="col-image">
-          <img src="/upload/detailing-auto.webp" alt="Detailing automobile professionnel" loading="lazy" />
+          <img
+            src="/upload/detailing-auto-3-1053.webp"
+            alt="Detailing automobile professionnel"
+            width="800"
+            height="533"
+            loading="lazy"
+          />
         </div>
       </div>
     </div>
@@ -32,14 +68,58 @@ const description = "Le detailing auto c'est quoi ? Présentation de notre activ
   <section class="content-section bg-light">
     <div class="container">
       <h2>Quelles sont les étapes d'un detailing ?</h2>
-      <p><strong>Avec le temps, la carrosserie de votre voiture peut perdre de sa brillance et devenir irrégulière suite à l'apparition de défauts. Le detailing auto comprend à la fois un nettoyage voiture minutieux et approfondi et une correction des défauts tels que les micro-rayures. Le detailing n'est pas un simple passage au karcher, il se décompose en plusieurs étapes :</strong></p>
+      <p>
+        <strong
+          >Avec le temps, la carrosserie de votre voiture peut perdre de sa
+          brillance et devenir irrégulière suite à l'apparition de défauts. Le
+          detailing auto comprend à la fois un nettoyage voiture minutieux et
+          approfondi et une correction des défauts tels que les micro-rayures.
+          Le detailing n'est pas un simple passage au karcher, il se décompose
+          en plusieurs étapes :</strong
+        >
+      </p>
       <ul class="etapes-list">
-        <li><strong>Prélavage</strong> : Élimination des grosses saletés à la mousse active</li>
-        <li><strong>Lavage</strong> : Lavage à la main avec méthode des deux seaux</li>
-        <li><strong>Décontamination</strong> : Élimination des contaminants ferreux et organiques</li>
-        <li><strong>Polissage</strong> : Correction des défauts et micro-rayures</li>
-        <li><strong>Protection</strong> : Application d'une protection céramique ou film</li>
+        <li>
+          <strong>Prélavage</strong> : Élimination des grosses saletés à la mousse
+          active
+        </li>
+        <li>
+          <strong>Lavage</strong> : Lavage à la main avec méthode des deux seaux
+        </li>
+        <li>
+          <strong>Décontamination</strong> : Élimination des contaminants ferreux
+          et organiques
+        </li>
+        <li>
+          <strong>Polissage</strong> : Correction des défauts et micro-rayures
+        </li>
+        <li>
+          <strong>Protection</strong> : Application d'une protection céramique ou
+          film
+        </li>
       </ul>
+
+      <!-- Video YouTube -->
+      <div class="video-container">
+        <div class="youtube-facade" data-video-id="4RQXqFljwWs">
+          <img
+            src="https://i.ytimg.com/vi/4RQXqFljwWs/maxresdefault.jpg"
+            alt="Vidéo detailing Auto Detailing Reims"
+            width="1280"
+            height="720"
+            loading="lazy"
+          />
+          <button class="play-btn" aria-label="Lire la vidéo">
+            <svg width="68" height="48" viewBox="0 0 68 48">
+              <path
+                fill="#cc0000"
+                d="M66.5 7.7c-.8-2.9-2.5-5.4-5.4-6.2C55.8 0 34 0 34 0S12.2 0 6.9 1.5c-2.9.8-4.6 3.3-5.4 6.2C0 13 0 24 0 24s0 11 1.5 16.3c.8 2.9 2.5 5.4 5.4 6.2C12.2 48 34 48 34 48s21.8 0 27.1-1.5c2.9-.8 4.6-3.3 5.4-6.2C68 35 68 24 68 24s0-11-1.5-16.3z"
+              ></path>
+              <path fill="#fff" d="M45 24L27 14v20"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -48,12 +128,43 @@ const description = "Le detailing auto c'est quoi ? Présentation de notre activ
       <div class="two-columns reverse">
         <div class="col-text">
           <h2>Detailing de l'intérieur du véhicule</h2>
-          <p>Un intérieur de voiture est difficile à entretenir à l'usage, d'autant plus s'il est de couleur claire. <strong>Que vous ayez un intérieur en tissu, simili-cuir, en cuir ou en alcantara, nous sommes en mesure de nettoyer celui-ci en profondeur et dans les moindres recoins en optant pour un detailing intérieur complet.</strong></p>
-          <p>Le detailing de l'intérieur est un nettoyage poussé à l'extrême, avec une aspiration et un nettoyage en profondeur des tissus de sièges, des tapis et moquettes. Les plastiques, les cuirs et éléments de garnitures sont également nettoyés et traités. Nous utilisons des techniques de nettoyage minutieuses et une gamme de produits professionnel haut de gamme pour préserver et redonner un aspect neuf à votre habitacle et vos éléments plastiques.</p>
-          <p>Nous sommes capables d'entretenir et protéger de nombreux éléments qui constituent l'intérieur de votre véhicule tels que les poignées, commandes, garnitures de portes, écrans tactiles ou encore les selleries en cuir. En effet la marque Xpel conçoit un <a href="/film-protection-habitacle-XPEL/">film de protection habitacle</a> qui va permettre de protéger durablement votre intérieur des outrages d'une utilisation quotidienne.</p>
+          <p>
+            Un intérieur de voiture est difficile à entretenir à l'usage,
+            d'autant plus s'il est de couleur claire. <strong
+              >Que vous ayez un intérieur en tissu, simili-cuir, en cuir ou en
+              alcantara, nous sommes en mesure de nettoyer celui-ci en
+              profondeur et dans les moindres recoins en optant pour un
+              detailing intérieur complet.</strong
+            >
+          </p>
+          <p>
+            Le detailing de l'intérieur est un nettoyage poussé à l'extrême,
+            avec une aspiration et un nettoyage en profondeur des tissus de
+            sièges, des tapis et moquettes. Les plastiques, les cuirs et
+            éléments de garnitures sont également nettoyés et traités. Nous
+            utilisons des techniques de nettoyage minutieuses et une gamme de
+            produits professionnel haut de gamme pour préserver et redonner un
+            aspect neuf à votre habitacle et vos éléments plastiques.
+          </p>
+          <p>
+            Nous sommes capables d'entretenir et protéger de nombreux éléments
+            qui constituent l'intérieur de votre véhicule tels que les poignées,
+            commandes, garnitures de portes, écrans tactiles ou encore les
+            selleries en cuir. En effet la marque Xpel conçoit un <a
+              href="/film-protection-habitacle-XPEL/"
+              >film de protection habitacle</a
+            > qui va permettre de protéger durablement votre intérieur des outrages
+            d'une utilisation quotidienne.
+          </p>
         </div>
         <div class="col-image">
-          <img src="/upload/detailing-interieur.webp" alt="Detailing intérieur véhicule" loading="lazy" />
+          <img
+            src="/upload/detailing-auto-2-1057.webp"
+            alt="Detailing intérieur véhicule"
+            width="800"
+            height="533"
+            loading="lazy"
+          />
         </div>
       </div>
     </div>
@@ -61,15 +172,53 @@ const description = "Le detailing auto c'est quoi ? Présentation de notre activ
 
   <section class="content-section bg-light">
     <div class="container">
-      <h2>Quelle rénovation pour mon véhicule ?</h2>
-      <p>Les kilomètres parcourus et l'usage des rouleaux en station de lavage auto et l'utilisation de matériel peu adapté favorise l'apparition de rayures et autres dommages. Suivant l'aspect du véhicule, nous effectuons un polissage de la carrosserie à la polisseuse. Différents "stages" sont proposés :</p>
-      <ul class="stages-list">
-        <li><strong>Stage 1</strong> : Lustrage de surface sans correction</li>
-        <li><strong>Stage 2</strong> : Correction des microrayures de surface</li>
-        <li><strong>Stage 4</strong> : Suppression jusqu'à 90% des rayures</li>
-      </ul>
-      <p>Au départ les éléments non concernés et fragiles sont masqués. Puis nous procédons à la correction des défauts à l'aide d'une polisseuse et de pads et polishs plus ou moins agressifs. Le but étant d'obtenir une surface brillante, la plus lisse possible et sans imperfections.</p>
-      <p>Lorsque le véhicule est fortement dégradé et rayé, nous proposons une <a href="/renovation-carrosserie-RestorFX/">réparation par RestorFX</a>. Ce procédé élimine de façon définitive les micro-rayures, les tourbillons, les éraflures et l'oxydation tout en conservant la peinture d'origine.</p>
+      <div class="two-columns">
+        <div class="col-text">
+          <h2>Quelle rénovation pour mon véhicule ?</h2>
+          <p>
+            Les kilomètres parcourus et l'usage des rouleaux en station de
+            lavage auto et l'utilisation de matériel peu adapté favorise
+            l'apparition de rayures et autres dommages. Suivant l'aspect du
+            véhicule, nous effectuons un polissage de la carrosserie à la
+            polisseuse. Différents "stages" sont proposés :
+          </p>
+          <ul class="stages-list">
+            <li>
+              <strong>Stage 1</strong> : Lustrage de surface sans correction
+            </li>
+            <li>
+              <strong>Stage 2</strong> : Correction des microrayures de surface
+            </li>
+            <li>
+              <strong>Stage 4</strong> : Suppression jusqu'à 90% des rayures
+            </li>
+          </ul>
+          <p>
+            Au départ les éléments non concernés et fragiles sont masqués. Puis
+            nous procédons à la correction des défauts à l'aide d'une polisseuse
+            et de pads et polishs plus ou moins agressifs. Le but étant
+            d'obtenir une surface brillante, la plus lisse possible et sans
+            imperfections.
+          </p>
+          <p>
+            Lorsque le véhicule est fortement dégradé et rayé, nous proposons
+            une <a href="/renovation-carrosserie-RestorFX/"
+              >réparation par RestorFX</a
+            >. Ce procédé élimine de façon définitive les micro-rayures, les
+            tourbillons, les éraflures et l'oxydation tout en conservant la
+            peinture d'origine.
+          </p>
+        </div>
+        <div class="col-image">
+          <img
+            src="/upload/detailing-auto-6-1052.webp"
+            alt="Polissage carrosserie automobile"
+            width="800"
+            height="533"
+            loading="lazy"
+          />
+        </div>
+      </div>
     </div>
   </section>
 
@@ -78,13 +227,44 @@ const description = "Le detailing auto c'est quoi ? Présentation de notre activ
       <div class="two-columns">
         <div class="col-text">
           <h2>Quelle protection pour mon véhicule ?</h2>
-          <p><strong>Pour conserver le plus longtemps possible un aspect neuf, nous vous conseillons d'appliquer un traitement ou un film protection carrosserie.</strong></p>
-          <p><a href="/traitement-ceramique/">Le traitement céramique</a> est une protection chimique à base de silanes et de siloxanes nanostructurés. Il forme une seconde peau qui protège le vernis des fientes d'oiseaux, des salissures et des légères microrayures. Cette barrière chimique offre une brillance intense et un effet hydrophobe permettant de faciliter les entretiens futurs.</p>
-          <p><a href="/film-protection-carrosserie/">Le film protection carrosserie</a> est un film adhésif transparent en polyuréthane quasiment invisible. Cette protection auto-cicatrisante est un véritable bouclier contre les rayures et impacts de gravillons. Il va permettre de conserver un aspect esthétique neuf et sans dommage pendant plusieurs années. Le film se pose sur l'intégralité du véhicule ou seulement sur certaines zones plus exposées aux rayures.</p>
-          <p>Selon vos besoins, nous vous aiderons à choisir la protection la plus adaptée à votre voiture.</p>
+          <p>
+            <strong
+              >Pour conserver le plus longtemps possible un aspect neuf, nous
+              vous conseillons d'appliquer un traitement ou un film protection
+              carrosserie.</strong
+            >
+          </p>
+          <p>
+            <a href="/traitement-ceramique/">Le traitement céramique</a> est une protection
+            chimique à base de silanes et de siloxanes nanostructurés. Il forme une
+            seconde peau qui protège le vernis des fientes d'oiseaux, des salissures
+            et des légères microrayures. Cette barrière chimique offre une brillance
+            intense et un effet hydrophobe permettant de faciliter les entretiens
+            futurs.
+          </p>
+          <p>
+            <a href="/film-protection-carrosserie/"
+              >Le film protection carrosserie</a
+            > est un film adhésif transparent en polyuréthane quasiment invisible.
+            Cette protection auto-cicatrisante est un véritable bouclier contre les
+            rayures et impacts de gravillons. Il va permettre de conserver un aspect
+            esthétique neuf et sans dommage pendant plusieurs années. Le film se pose
+            sur l'intégralité du véhicule ou seulement sur certaines zones plus exposées
+            aux rayures.
+          </p>
+          <p>
+            Selon vos besoins, nous vous aiderons à choisir la protection la
+            plus adaptée à votre voiture.
+          </p>
         </div>
         <div class="col-image">
-          <img src="/upload/protection-ceramique.webp" alt="Protection céramique automobile" loading="lazy" />
+          <img
+            src="/upload/detailing-auto-0-1054.webp"
+            alt="Protection céramique automobile"
+            width="800"
+            height="533"
+            loading="lazy"
+          />
         </div>
       </div>
     </div>
@@ -95,33 +275,104 @@ const description = "Le detailing auto c'est quoi ? Présentation de notre activ
       <h2>Autres prestations</h2>
       <div class="services-grid">
         <div class="service-card">
+          <img
+            src="/upload/film-vitres-teintees-xpel-2325.webp"
+            alt="Vitres teintées"
+            width="800"
+            height="533"
+            loading="lazy"
+          />
           <h3>Vitres teintées</h3>
-          <p>Auto Detailing Reims propose la pose de film teinté de la marque Xpel, leader mondial sur le segment des films pour vitres automobile. Le film teinté offre une réelle protection contre les rayons UV et la chaleur.</p>
+          <p>
+            Auto Detailing Reims propose la pose de film teinté de la marque
+            Xpel, leader mondial sur le segment des films pour vitres
+            automobile. Le film teinté offre une réelle protection contre les
+            rayons UV et la chaleur.
+          </p>
           <a href="/vitre-teinte/" class="btn-link">En savoir plus</a>
         </div>
         <div class="service-card">
+          <img
+            src="/upload/debosselage-sans-peinture-001-1241.webp"
+            alt="Débosselage sans peinture"
+            width="800"
+            height="533"
+            loading="lazy"
+          />
           <h3>Débosselage sans peinture</h3>
-          <p>Vous avez de vilaines bosses sur votre capot ou sur le toit de votre auto ? Nos techniciens formés peuvent éliminer impacts de chariot, coups de porte, enfoncements et impacts de grêle.</p>
-          <a href="/debosselage-sans-peinture/" class="btn-link">En savoir plus</a>
+          <p>
+            Vous avez de vilaines bosses sur votre capot ou sur le toit de votre
+            auto ? Nos techniciens formés peuvent éliminer impacts de chariot,
+            coups de porte, enfoncements et impacts de grêle.
+          </p>
+          <a href="/debosselage-sans-peinture/" class="btn-link"
+            >En savoir plus</a
+          >
         </div>
         <div class="service-card">
+          <img
+            src="/upload/protections-de-jantes-2322.webp"
+            alt="Protection de jantes"
+            width="800"
+            height="533"
+            loading="lazy"
+          />
           <h3>Protection de jantes</h3>
-          <p>Les protections de jantes Alloygator protègent des dommages lors des manoeuvres de stationnement. Conçues en nylon résistant, elles s'intègrent entre le pneu et la jante.</p>
+          <p>
+            Les protections de jantes Alloygator protègent des dommages lors des
+            manoeuvres de stationnement. Conçues en nylon résistant, elles
+            s'intègrent entre le pneu et la jante.
+          </p>
           <a href="/protection-jantes/" class="btn-link">En savoir plus</a>
         </div>
         <div class="service-card">
+          <img
+            src="/upload/covering-2326.webp"
+            alt="Covering automobile"
+            width="800"
+            height="533"
+            loading="lazy"
+          />
           <h3>Covering</h3>
-          <p>Nous personnalisons selon votre convenance n'importe quels éléments : réservoir de moto, inserts intérieurs, coques de rétroviseur, jusqu'à une carrosserie complète.</p>
+          <p>
+            Nous personnalisons selon votre convenance n'importe quels éléments
+            : réservoir de moto, inserts intérieurs, coques de rétroviseur,
+            jusqu'à une carrosserie complète.
+          </p>
           <a href="/covering-voiture/" class="btn-link">En savoir plus</a>
         </div>
         <div class="service-card">
+          <img
+            src="/upload/film-de-protection-habitacle-xpel-2327.webp"
+            alt="Film protection habitacle"
+            width="800"
+            height="533"
+            loading="lazy"
+          />
           <h3>Film protection habitacle</h3>
-          <p>Protégez poignées, commandes, garnitures de portes, écrans tactiles et éléments noir laqué avec la pose d'un film de protection habitacle de la marque Xpel.</p>
-          <a href="/film-protection-habitacle-XPEL/" class="btn-link">En savoir plus</a>
+          <p>
+            Protégez poignées, commandes, garnitures de portes, écrans tactiles
+            et éléments noir laqué avec la pose d'un film de protection
+            habitacle de la marque Xpel.
+          </p>
+          <a href="/film-protection-habitacle-XPEL/" class="btn-link"
+            >En savoir plus</a
+          >
         </div>
         <div class="service-card">
+          <img
+            src="/upload/dalle-de-sol-swisstrax-2320.webp"
+            alt="Dalles de sol Swisstrax"
+            width="800"
+            height="533"
+            loading="lazy"
+          />
           <h3>Dalles de sol garage</h3>
-          <p>Revendeur officiel de dalles de sol Swisstrax. Combinez différentes couleurs, mélangez différents styles et ajoutez un logo pour personnaliser votre sol de garage.</p>
+          <p>
+            Revendeur officiel de dalles de sol Swisstrax. Combinez différentes
+            couleurs, mélangez différents styles et ajoutez un logo pour
+            personnaliser votre sol de garage.
+          </p>
           <a href="/dalle-garage/" class="btn-link">En savoir plus</a>
         </div>
       </div>
@@ -129,22 +380,203 @@ const description = "Le detailing auto c'est quoi ? Présentation de notre activ
   </section>
 </BaseLayout>
 
+<script>
+  // YouTube Facade - Load video on click
+  document.querySelectorAll(".youtube-facade").forEach((facade) => {
+    facade.addEventListener("click", function () {
+      const videoId = this.dataset.videoId;
+      const iframe = document.createElement("iframe");
+      iframe.src = `https://www.youtube.com/embed/${videoId}?autoplay=1`;
+      iframe.allow =
+        "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture";
+      iframe.allowFullscreen = true;
+      iframe.style.cssText =
+        "position:absolute;top:0;left:0;width:100%;height:100%;border:0;";
+      this.innerHTML = "";
+      this.appendChild(iframe);
+      this.style.cursor = "default";
+    });
+  });
+</script>
+
+<script is:inline>
+  // GSAP Animations - Wait for window load to ensure GSAP is available
+  window.addEventListener("load", function () {
+    if (typeof gsap === "undefined" || typeof ScrollTrigger === "undefined") {
+      console.log("GSAP not available");
+      return;
+    }
+
+    // Hero background subtle zoom (hero-content animation is handled by BaseLayout)
+    gsap.to(".hero-bg", {
+      scale: 1.1,
+      duration: 15,
+      ease: "none",
+    });
+
+    // Section titles - fade up
+    document.querySelectorAll(".content-section h2").forEach(function (el) {
+      gsap.set(el, { opacity: 0, y: 30 });
+      gsap.to(el, {
+        opacity: 1,
+        y: 0,
+        duration: 0.6,
+        scrollTrigger: { trigger: el, start: "top 85%" },
+      });
+    });
+
+    // Two-column text - slide from left
+    document.querySelectorAll(".col-text").forEach(function (el) {
+      gsap.set(el, { opacity: 0, x: -40 });
+      gsap.to(el, {
+        opacity: 1,
+        x: 0,
+        duration: 0.7,
+        scrollTrigger: { trigger: el, start: "top 80%" },
+      });
+    });
+
+    // Two-column images - slide from right
+    document.querySelectorAll(".col-image").forEach(function (el) {
+      gsap.set(el, { opacity: 0, x: 40 });
+      gsap.to(el, {
+        opacity: 1,
+        x: 0,
+        duration: 0.7,
+        scrollTrigger: { trigger: el, start: "top 80%" },
+      });
+    });
+
+    // Service cards - staggered fade up
+    document.querySelectorAll(".service-card").forEach(function (el, i) {
+      gsap.set(el, { opacity: 0, y: 40 });
+      gsap.to(el, {
+        opacity: 1,
+        y: 0,
+        duration: 0.5,
+        delay: i * 0.1,
+        scrollTrigger: { trigger: ".services-grid", start: "top 80%" },
+      });
+    });
+
+    // Etapes list items - staggered
+    document.querySelectorAll(".etapes-list li").forEach(function (el, i) {
+      gsap.set(el, { opacity: 0, x: 20 });
+      gsap.to(el, {
+        opacity: 1,
+        x: 0,
+        duration: 0.4,
+        delay: i * 0.1,
+        scrollTrigger: { trigger: ".etapes-list", start: "top 85%" },
+      });
+    });
+
+    // Stages list items - staggered
+    document.querySelectorAll(".stages-list li").forEach(function (el, i) {
+      gsap.set(el, { opacity: 0, x: 20 });
+      gsap.to(el, {
+        opacity: 1,
+        x: 0,
+        duration: 0.4,
+        delay: i * 0.1,
+        scrollTrigger: { trigger: ".stages-list", start: "top 85%" },
+      });
+    });
+
+    // Video container - scale up
+    var videoContainer = document.querySelector(".video-container");
+    if (videoContainer) {
+      gsap.set(videoContainer, { opacity: 0, scale: 0.95 });
+      gsap.to(videoContainer, {
+        opacity: 1,
+        scale: 1,
+        duration: 0.6,
+        scrollTrigger: { trigger: videoContainer, start: "top 85%" },
+      });
+    }
+
+    // Refresh ScrollTrigger
+    ScrollTrigger.refresh();
+  });
+</script>
+
 <style>
   .hero-page {
     position: relative;
     height: 40vh;
     min-height: 300px;
-    background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
     display: flex;
     align-items: center;
     justify-content: center;
+    overflow: hidden;
+  }
+
+  .hero-bg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 0;
+  }
+
+  .hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 1;
+  }
+
+  .hero-content {
+    position: relative;
+    z-index: 2;
+    opacity: 1;
   }
 
   .hero-page h1 {
     color: white;
     font-size: clamp(2rem, 5vw, 3.5rem);
     text-align: center;
-    font-family: 'Questrial', sans-serif;
+    font-family: "Questrial", sans-serif;
+  }
+
+  /* YouTube Video Facade */
+  .video-container {
+    margin-top: 2rem;
+    max-width: 700px;
+  }
+
+  .youtube-facade {
+    position: relative;
+    padding-bottom: 56.25%;
+    background: #000;
+    border-radius: 8px;
+    overflow: hidden;
+    cursor: pointer;
+  }
+
+  .youtube-facade img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .youtube-facade .play-btn {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: none;
+    border: none;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+  }
+
+  .youtube-facade:hover .play-btn {
+    transform: translate(-50%, -50%) scale(1.1);
   }
 
   .content-section {
@@ -167,7 +599,7 @@ const description = "Le detailing auto c'est quoi ? Présentation de notre activ
   }
 
   h2 {
-    font-family: 'Questrial', sans-serif;
+    font-family: "Questrial", sans-serif;
     font-size: clamp(1.5rem, 3vw, 2.2rem);
     margin-bottom: 1.5rem;
     color: #333;
@@ -180,7 +612,7 @@ const description = "Le detailing auto c'est quoi ? Présentation de notre activ
   p {
     line-height: 1.8;
     margin-bottom: 1rem;
-    color: #555;
+    color: #444;
   }
 
   .bg-dark p {
@@ -188,7 +620,8 @@ const description = "Le detailing auto c'est quoi ? Présentation de notre activ
   }
 
   a {
-    color: #c41e3a;
+    color: #8b1228;
+    text-decoration: underline;
   }
 
   .two-columns {
@@ -209,23 +642,26 @@ const description = "Le detailing auto c'est quoi ? Présentation de notre activ
   .col-image img {
     width: 100%;
     border-radius: 8px;
-    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
   }
 
-  .etapes-list, .stages-list {
+  .etapes-list,
+  .stages-list {
     list-style: none;
     padding: 0;
     margin: 2rem 0;
   }
 
-  .etapes-list li, .stages-list li {
+  .etapes-list li,
+  .stages-list li {
     padding: 0.8rem 0;
     padding-left: 2rem;
     position: relative;
     border-bottom: 1px solid #ddd;
   }
 
-  .etapes-list li::before, .stages-list li::before {
+  .etapes-list li::before,
+  .stages-list li::before {
     content: "✓";
     position: absolute;
     left: 0;
@@ -242,9 +678,31 @@ const description = "Le detailing auto c'est quoi ? Présentation de notre activ
 
   .service-card {
     background: #2d2d2d;
-    padding: 2rem;
+    padding: 0;
     border-radius: 8px;
     transition: transform 0.3s ease;
+    overflow: hidden;
+  }
+
+  .service-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+  }
+
+  .service-card h3,
+  .service-card p,
+  .service-card .btn-link {
+    margin-left: 1.5rem;
+    margin-right: 1.5rem;
+  }
+
+  .service-card h3 {
+    margin-top: 1.5rem;
+  }
+
+  .service-card .btn-link {
+    margin-bottom: 1.5rem;
   }
 
   .service-card:hover {
@@ -252,9 +710,9 @@ const description = "Le detailing auto c'est quoi ? Présentation de notre activ
   }
 
   .service-card h3 {
-    color: #c41e3a;
+    color: #e84c4c;
     margin-bottom: 1rem;
-    font-family: 'Questrial', sans-serif;
+    font-family: "Questrial", sans-serif;
   }
 
   .service-card p {
@@ -266,14 +724,14 @@ const description = "Le detailing auto c'est quoi ? Présentation de notre activ
     color: white;
     text-decoration: none;
     padding: 0.5rem 1rem;
-    border: 1px solid #c41e3a;
+    border: 1px solid #e84c4c;
     border-radius: 4px;
     transition: all 0.3s ease;
     display: inline-block;
   }
 
   .btn-link:hover {
-    background: #c41e3a;
+    background: #e84c4c;
   }
 
   @media (max-width: 768px) {

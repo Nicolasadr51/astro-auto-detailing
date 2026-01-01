@@ -1,0 +1,354 @@
+/* ========================================
+   SECTIONS.CSS - Styles pour les sections de page
+   ======================================== */
+
+/* HERO SECTION */
+.hero {
+  max-height: 70vh;
+  overflow: hidden;
+  height: 400px;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.hero-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 0;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 1;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  padding: 20px;
+}
+
+.hero h1 {
+  font-family: "Questrial", sans-serif;
+  font-size: 2.5rem;
+  color: #fff;
+  font-weight: 400;
+}
+
+/* INTRO SECTION */
+.intro {
+  padding: 60px 20px;
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.intro p {
+  margin-bottom: 20px;
+  color: #444;
+}
+
+.intro strong {
+  font-weight: 500;
+}
+
+/* BADGES SECTION */
+.badges {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding: 40px 20px 100px;
+  flex-wrap: wrap;
+  background: var(--dark);
+}
+
+.badge-item {
+  position: relative;
+  width: 350px;
+  height: 320px;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.badge-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.badge-item .badge-label {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: rgba(0, 0, 0, 0.7);
+  color: #fff;
+  text-align: center;
+  padding: 15px;
+  font-family: "Questrial", sans-serif;
+  font-size: 1.1rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* COUNTERS SECTION */
+.counters {
+  background: linear-gradient(135deg, var(--red) 0%, #aa0000 100%);
+  padding: 60px 20px;
+}
+
+.counters-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.counter-item {
+  color: #fff;
+}
+
+.counter-number {
+  font-family: "Questrial", sans-serif;
+  font-size: 4rem;
+  font-weight: 700;
+  display: inline;
+}
+
+.counter-suffix {
+  font-family: "Questrial", sans-serif;
+  font-size: 2.5rem;
+  font-weight: 400;
+}
+
+.counter-label {
+  font-size: 1rem;
+  margin-top: 10px;
+  opacity: 0.9;
+}
+
+/* SHOP BANNER PARALLAX */
+.shop-banner-parallax {
+  position: relative;
+  height: 400px;
+  margin: 0 0 40px 0;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.parallax-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 0;
+}
+
+.parallax-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 1;
+}
+
+.shop-banner-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  color: #fff;
+}
+
+.shop-banner-content h2 {
+  font-family: "Questrial", sans-serif;
+  font-size: 2.5rem;
+  margin-bottom: 30px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+  font-weight: 400;
+}
+
+.btn-shop {
+  background: var(--red);
+  color: #fff !important;
+  border: 2px solid var(--red);
+  padding: 15px 40px;
+  font-size: 1.1rem;
+  display: inline-block;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.btn-shop:hover {
+  background: gold !important;
+  border-color: gold !important;
+  color: #1a1a1a !important;
+  transform: translateY(-3px);
+  box-shadow: 0 10px 30px rgba(255, 215, 0, 0.4);
+}
+
+/* SWISSTRAX LAYOUT */
+.swisstrax-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.swisstrax-left h3 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  color: #333;
+}
+
+.swisstrax-left p {
+  text-align: justify;
+  line-height: 1.7;
+  margin-bottom: 1.5rem;
+}
+
+.swisstrax-img-bottom,
+.swisstrax-img-main {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.swisstrax-img-main {
+  margin-bottom: 1.5rem;
+}
+
+/* YOUTUBE FACADE */
+.youtube-facade {
+  position: relative;
+  width: 100%;
+  padding-bottom: 56.25%;
+  background: #000;
+  border-radius: 8px;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.youtube-facade img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.youtube-facade .play-btn {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: none;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.youtube-facade:hover .play-btn {
+  transform: translate(-50%, -50%) scale(1.1);
+}
+
+/* ========================================
+   RESPONSIVE - TABLET
+   ======================================== */
+@media (max-width: 1024px) and (min-width: 769px) {
+  .badges {
+    gap: 25px;
+  }
+
+  .badge-item {
+    width: 280px;
+    height: 260px;
+  }
+
+  .counters-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+  }
+
+  .counter-number {
+    font-size: 3rem;
+  }
+
+  .swisstrax-layout {
+    gap: 1.5rem;
+  }
+
+  .shop-banner-content h2 {
+    font-size: 2rem;
+  }
+}
+
+/* ========================================
+   RESPONSIVE - MOBILE
+   ======================================== */
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 1.8rem;
+  }
+
+  .badges {
+    gap: 20px;
+  }
+
+  .badge-item {
+    width: 100%;
+    max-width: 320px;
+  }
+
+  .counters-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+  }
+
+  .counter-number {
+    font-size: 2.5rem;
+  }
+
+  .counter-suffix {
+    font-size: 1.5rem;
+  }
+
+  .shop-banner-parallax {
+    height: 300px;
+    margin: 0 0 40px 0;
+  }
+
+  .shop-banner-content h2 {
+    font-size: 1.6rem;
+    padding: 0 20px;
+  }
+
+  .btn-shop {
+    padding: 12px 30px;
+    font-size: 1rem;
+  }
+
+  .swisstrax-layout {
+    grid-template-columns: 1fr;
+  }
+}

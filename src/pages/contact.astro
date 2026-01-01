@@ -1,0 +1,499 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+---
+
+<BaseLayout
+  title="Contact"
+  description="Contactez Auto Detailing Reims pour vos projets de protection et rénovation automobile. Devis gratuit, conseils personnalisés."
+>
+  <section class="contact-page">
+    <div class="container">
+      <div class="contact-grid">
+        <!-- Formulaire -->
+        <div class="contact-form-wrapper">
+          <h1>Contactez-nous</h1>
+          <p class="contact-intro">
+            Vous avez un projet ? Une question ? Remplissez le formulaire
+            ci-dessous et nous vous répondrons sous 24 à 48h.
+          </p>
+
+          <form id="contact-form" class="contact-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name"
+                  >Nom complet <span class="required">*</span></label
+                >
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  required
+                  autocomplete="name"
+                  placeholder="Jean Dupont"
+                />
+                <span class="error-message" id="name-error"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="email">Email <span class="required">*</span></label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  required
+                  autocomplete="email"
+                  placeholder="jean@exemple.com"
+                />
+                <span class="error-message" id="email-error"></span>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="phone">Téléphone</label>
+                <input
+                  type="tel"
+                  id="phone"
+                  name="phone"
+                  autocomplete="tel"
+                  placeholder="06 12 34 56 78"
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="service">Service souhaité</label>
+                <select id="service" name="service">
+                  <option value="">Sélectionnez un service</option>
+                  <option value="ceramique"
+                    >Protection céramique Gtechniq</option
+                  >
+                  <option value="ppf">Film protection PPF XPEL</option>
+                  <option value="restorfx">Rénovation RestorFX</option>
+                  <option value="vitres">Films teintés vitrage</option>
+                  <option value="covering">Covering</option>
+                  <option value="detailing">Detailing complet</option>
+                  <option value="boutique"
+                    >Question produit boutique en ligne</option
+                  >
+                  <option value="autre">Autre demande</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="vehicle">Véhicule (marque, modèle, année)</label>
+              <input
+                type="text"
+                id="vehicle"
+                name="vehicle"
+                placeholder="Ex: Porsche 911 Carrera 2023"
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="message"
+                >Votre message <span class="required">*</span></label
+              >
+              <textarea
+                id="message"
+                name="message"
+                rows="5"
+                required
+                placeholder="Décrivez votre projet ou posez votre question..."
+              ></textarea>
+              <span class="error-message" id="message-error"></span>
+            </div>
+
+            <div class="form-group form-checkbox">
+              <label class="checkbox-label">
+                <input type="checkbox" id="consent" name="consent" required />
+                <span class="checkmark"></span>
+                J'accepte que mes données soient utilisées pour traiter ma demande.
+                <a href="/politique-de-confidentialite/" target="_blank"
+                  >Voir la politique de confidentialité</a
+                >
+              </label>
+              <span class="error-message" id="consent-error"></span>
+            </div>
+
+            <button type="submit" class="btn btn-submit" id="submit-btn">
+              <span class="btn-text">Envoyer ma demande</span>
+              <span class="btn-loading" hidden>
+                <svg class="spinner" viewBox="0 0 24 24">
+                  <circle
+                    cx="12"
+                    cy="12"
+                    r="10"
+                    stroke="currentColor"
+                    stroke-width="3"
+                    fill="none"
+                    stroke-dasharray="31.4 31.4"></circle>
+                </svg>
+                Envoi en cours...
+              </span>
+            </button>
+
+            <div id="form-success" class="form-message form-success" hidden>
+              ✅ Merci ! Votre message a été envoyé. Nous vous répondrons sous
+              24 à 48h.
+            </div>
+
+            <div id="form-error" class="form-message form-error-msg" hidden>
+              ❌ Une erreur est survenue. Veuillez réessayer ou nous appeler
+              directement.
+            </div>
+          </form>
+        </div>
+
+        <!-- Infos de contact -->
+        <div class="contact-info">
+          <div class="info-card">
+            <h3>📍 Adresse</h3>
+            <p>
+              <strong>Auto Detailing Reims</strong><br />
+              102 Avenue Nationale<br />
+              La Neuvillette<br />
+              51100 REIMS
+            </p>
+          </div>
+
+          <div class="info-card">
+            <h3>📞 Téléphone</h3>
+            <p>
+              <a href="tel:+33326406332">03 26 40 63 32</a>
+            </p>
+          </div>
+
+          <div class="info-card">
+            <h3>🕐 Horaires</h3>
+            <p>
+              Lundi - Vendredi : 9h-12h / 14h-19h<br />
+              Samedi : 10h-17h<br />
+              Dimanche : Fermé
+            </p>
+          </div>
+
+          <div class="info-card">
+            <h3>📧 Email</h3>
+            <p>
+              <a href="mailto:contact@auto-detailing-reims.com"
+                >contact@auto-detailing-reims.com</a
+              >
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .contact-page {
+    padding: 80px 0;
+    background: #f9f9f9;
+  }
+
+  .contact-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 50px;
+  }
+
+  .contact-form-wrapper h1 {
+    font-family: "Questrial", sans-serif;
+    font-size: 2.2rem;
+    color: var(--dark);
+    margin-bottom: 15px;
+  }
+
+  .contact-intro {
+    color: #666;
+    margin-bottom: 30px;
+  }
+
+  .contact-form {
+    background: #fff;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  }
+
+  .form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+
+  .form-group {
+    margin-bottom: 25px;
+  }
+
+  .form-group label {
+    display: block;
+    font-weight: 500;
+    margin-bottom: 8px;
+    color: var(--dark);
+  }
+
+  .required {
+    color: var(--red);
+  }
+
+  .form-group input,
+  .form-group select,
+  .form-group textarea {
+    width: 100%;
+    padding: 14px 16px;
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-family: inherit;
+    transition:
+      border-color 0.3s ease,
+      box-shadow 0.3s ease;
+  }
+
+  .form-group input:focus,
+  .form-group select:focus,
+  .form-group textarea:focus {
+    outline: none;
+    border-color: var(--red);
+    box-shadow: 0 0 0 3px rgba(204, 0, 0, 0.1);
+  }
+
+  .form-group input.error,
+  .form-group textarea.error {
+    border-color: #dc3545;
+  }
+
+  .error-message {
+    display: block;
+    color: #dc3545;
+    font-size: 0.85rem;
+    margin-top: 5px;
+  }
+
+  .form-checkbox {
+    margin-bottom: 30px;
+  }
+
+  .checkbox-label {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    font-size: 0.9rem;
+    color: #666;
+    cursor: pointer;
+  }
+
+  .checkbox-label input {
+    width: 18px;
+    height: 18px;
+    margin-top: 2px;
+    accent-color: var(--red);
+  }
+
+  .checkbox-label a {
+    color: var(--red);
+    text-decoration: underline;
+  }
+
+  .btn-submit {
+    width: 100%;
+    padding: 16px;
+    font-size: 1rem;
+    background: var(--red);
+    border: none;
+    color: #fff;
+  }
+
+  .btn-loading {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+  }
+
+  .spinner {
+    width: 20px;
+    height: 20px;
+    animation: spin 1s linear infinite;
+  }
+
+  @keyframes spin {
+    to {
+      transform: rotate(360deg);
+    }
+  }
+
+  .form-message {
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+    font-weight: 500;
+  }
+
+  .form-success {
+    background: #d4edda;
+    color: #155724;
+  }
+
+  .form-error-msg {
+    background: #f8d7da;
+    color: #721c24;
+  }
+
+  /* Contact Info */
+  .contact-info {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .info-card {
+    background: #fff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  }
+
+  .info-card h3 {
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+    color: var(--dark);
+  }
+
+  .info-card p {
+    color: #666;
+    line-height: 1.7;
+  }
+
+  .info-card a {
+    color: var(--red);
+    font-weight: 500;
+  }
+
+  .info-card a:hover {
+    text-decoration: underline;
+  }
+
+  @media (max-width: 900px) {
+    .contact-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .form-row {
+      grid-template-columns: 1fr;
+    }
+
+    .contact-form {
+      padding: 25px;
+    }
+  }
+</style>
+
+<script>
+  const form = document.getElementById("contact-form") as HTMLFormElement;
+  const submitBtn = document.getElementById("submit-btn");
+  const btnText = submitBtn?.querySelector(".btn-text");
+  const btnLoading = submitBtn?.querySelector(".btn-loading");
+  const successMsg = document.getElementById("form-success");
+  const errorMsg = document.getElementById("form-error");
+
+  form?.addEventListener("submit", async (e) => {
+    e.preventDefault();
+
+    // Reset messages
+    successMsg?.setAttribute("hidden", "");
+    errorMsg?.setAttribute("hidden", "");
+
+    // Validate
+    let isValid = true;
+
+    const name = document.getElementById("name") as HTMLInputElement;
+    const email = document.getElementById("email") as HTMLInputElement;
+    const message = document.getElementById("message") as HTMLTextAreaElement;
+    const consent = document.getElementById("consent") as HTMLInputElement;
+
+    // Clear previous errors
+    document
+      .querySelectorAll(".error")
+      .forEach((el) => el.classList.remove("error"));
+    document
+      .querySelectorAll(".error-message")
+      .forEach((el) => (el.textContent = ""));
+
+    if (!name.value.trim()) {
+      name.classList.add("error");
+      document.getElementById("name-error")!.textContent =
+        "Veuillez entrer votre nom";
+      isValid = false;
+    }
+
+    if (!email.value.trim() || !email.value.includes("@")) {
+      email.classList.add("error");
+      document.getElementById("email-error")!.textContent =
+        "Veuillez entrer un email valide";
+      isValid = false;
+    }
+
+    if (!message.value.trim()) {
+      message.classList.add("error");
+      document.getElementById("message-error")!.textContent =
+        "Veuillez entrer votre message";
+      isValid = false;
+    }
+
+    if (!consent.checked) {
+      document.getElementById("consent-error")!.textContent =
+        "Veuillez accepter la politique de confidentialité";
+      isValid = false;
+    }
+
+    if (!isValid) return;
+
+    // Show loading
+    btnText?.setAttribute("hidden", "");
+    btnLoading?.removeAttribute("hidden");
+    (submitBtn as HTMLButtonElement).disabled = true;
+
+    // Envoi vers le script PHP sur le serveur
+    try {
+      const formData = {
+        name: (document.getElementById("name") as HTMLInputElement).value,
+        email: (document.getElementById("email") as HTMLInputElement).value,
+        phone: (document.getElementById("phone") as HTMLInputElement).value,
+        service: (document.getElementById("service") as HTMLSelectElement)
+          .value,
+        vehicle: (document.getElementById("vehicle") as HTMLInputElement).value,
+        message: (document.getElementById("message") as HTMLTextAreaElement)
+          .value,
+      };
+
+      const response = await fetch("/api/contact.php", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify(formData),
+      });
+
+      const result = await response.json();
+
+      if (response.ok && result.success) {
+        form.reset();
+        successMsg?.removeAttribute("hidden");
+      } else {
+        throw new Error(result.message || "Erreur inconnue");
+      }
+    } catch (error) {
+      errorMsg?.removeAttribute("hidden");
+      console.error("Erreur envoi formulaire:", error);
+    } finally {
+      btnText?.removeAttribute("hidden");
+      btnLoading?.setAttribute("hidden", "");
+      (submitBtn as HTMLButtonElement).disabled = false;
+    }
+  });
+</script>

@@ -1,0 +1,172 @@
+/* Global CSS Variables & Reset */
+
+:root {
+  --red: #cc0000;
+  --dark: #1a1a1a;
+  --gray: #666;
+  --bg-alt: #2a2a2a;
+}
+
+/* RESET */
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Rubik", sans-serif;
+  font-weight: 300;
+  font-size: 16px;
+  line-height: 1.7;
+  color: #333;
+  background: #fff;
+  padding-top: 120px; /* Space for fixed header */
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+ul {
+  list-style: none;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* BOUTONS GLOBAUX - Effet Gold Sport */
+.btn,
+.btn-more {
+  display: inline-block;
+  background: transparent;
+  border: 2px solid var(--dark);
+  color: var(--dark);
+  padding: 15px 40px;
+  font-weight: 500;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.btn:hover,
+.btn-more:hover {
+  background: gold !important;
+  border-color: gold !important;
+  color: #1a1a1a !important;
+  transform: translateY(-3px);
+  box-shadow: 0 10px 30px rgba(255, 215, 0, 0.4);
+}
+
+@media (max-width: 900px) {
+  body {
+    padding-top: 100px;
+  }
+}
+
+/* ========================================
+   ACCESSIBILITY STYLES
+   ======================================== */
+
+/* Focus visible - Outline visible pour navigation clavier */
+:focus-visible {
+  outline: 3px solid var(--red);
+  outline-offset: 3px;
+}
+
+/* Supprimer outline pour click souris mais garder pour clavier */
+:focus:not(:focus-visible) {
+  outline: none;
+}
+
+/* Liens focus dans le contenu */
+a:focus-visible {
+  outline: 2px solid var(--red);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+/* Boutons focus */
+.btn:focus-visible,
+.btn-more:focus-visible,
+button:focus-visible {
+  outline: 3px solid gold;
+  outline-offset: 3px;
+  box-shadow: 0 0 0 6px rgba(255, 215, 0, 0.3);
+}
+
+/* Skip to content link - pour navigation clavier */
+.skip-link {
+  position: absolute;
+  top: -100px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--red);
+  color: #fff;
+  padding: 12px 24px;
+  z-index: 10000;
+  font-weight: 500;
+  border-radius: 0 0 8px 8px;
+  text-decoration: none;
+  transition: top 0.3s ease;
+}
+
+.skip-link:focus {
+  top: 0;
+}
+
+/* Classe utilitaire pour cacher visuellement mais garder accessible */
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Respect de prefers-reduced-motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* High contrast mode support */
+@media (prefers-contrast: high) {
+  :root {
+    --red: #ff0000;
+  }
+  
+  .btn,
+  .btn-more {
+    border-width: 3px;
+  }
+}

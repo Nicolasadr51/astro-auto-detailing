@@ -1,0 +1,147 @@
+---
+
+---
+
+<footer class="footer" role="contentinfo" aria-label="Pied de page">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-title">Services</p>
+        <a href="/detailing-auto/">Le detailing auto</a>
+        <a href="/traitement-ceramique/">Protection céramique Gtechniq</a>
+        <a href="/renovation-carrosserie-RestorFX/">Vernissage RestorFX</a>
+        <a href="/film-protection-carrosserie/">Film protection carrosserie</a>
+        <a href="/vitre-teinte/">Films teintés de vitrage</a>
+        <a href="/covering-voiture/">Covering</a>
+        <a href="/dalle-garage/">Dalles de sol garage</a>
+      </div>
+      <div>
+        <p class="footer-title">Contact</p>
+        <p>
+          <strong>SARL Auto Detailing Reims</strong><br />102 Avenue Nationale<br
+          />La Neuvillette<br />51100 REIMS<br /><br />Tél. : <a
+            href="tel:+33326406332">03 26 40 63 32</a
+          >
+        </p>
+      </div>
+      <div>
+        <p class="footer-title">Horaires</p>
+        <p>
+          Lundi au vendredi<br />9h-12h et 14h-19h<br /><br />Samedi 10h-17h
+        </p>
+      </div>
+    </div>
+
+    <!-- Google Maps -->
+    <div class="footer-map">
+      <p class="footer-title">Nous trouver</p>
+      <div class="map-container">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2612.845!2d4.0317!3d49.2583!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47e975dcfc3c45df%3A0xc144caeae619f927!2sAuto%20Detailing%20Reims!5e0!3m2!1sfr!2sfr!4v1703876800000!5m2!1sfr!2sfr"
+          width="100%"
+          height="250"
+          style="border:0;"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Auto Detailing Reims - Localisation"></iframe>
+      </div>
+      <a
+        href="https://maps.google.com/?q=Auto+Detailing+Reims,102+Avenue+Nationale,51100+Reims"
+        target="_blank"
+        rel="noopener"
+        class="map-link"
+      >
+        Ouvrir dans Google Maps →
+      </a>
+    </div>
+
+    <div class="footer-bottom">
+      <p>
+        © 2025 Auto Detailing Reims · <a
+          href="/mentions-legales-societe-auto-detailing-reims/"
+          >Mentions légales</a
+        > · <a href="/politique-de-confidentialite/"
+          >Politique de confidentialité</a
+        >
+      </p>
+    </div>
+  </div>
+</footer>
+
+<style>
+  .footer {
+    background: var(--dark);
+    color: #e0e0e0;
+    padding: 60px 0 30px;
+    margin-top: 0;
+  }
+  .footer-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+  }
+  .footer h4,
+  .footer-title {
+    color: #fff;
+    font-size: 1rem;
+    margin-bottom: 20px;
+    font-weight: 500;
+  }
+  .footer a {
+    display: block;
+    color: #e0e0e0;
+    padding: 5px 0;
+    font-size: 14px;
+  }
+  .footer a:hover {
+    color: var(--red);
+  }
+  .footer p {
+    font-size: 14px;
+    line-height: 1.8;
+  }
+
+  /* Google Maps Section */
+  .footer-map {
+    margin-top: 50px;
+    padding-top: 40px;
+    border-top: 1px solid #333;
+  }
+  .map-container {
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+  }
+  .map-container iframe {
+    display: block;
+  }
+  .map-link {
+    display: inline-block;
+    margin-top: 15px;
+    color: #ff4444 !important;
+    font-size: 14px;
+    transition: all 0.3s ease;
+  }
+  .map-link:hover {
+    color: #fff !important;
+    transform: translateX(5px);
+  }
+
+  .footer-bottom {
+    border-top: 1px solid #333;
+    margin-top: 40px;
+    padding-top: 20px;
+    text-align: center;
+    font-size: 13px;
+  }
+
+  @media (max-width: 900px) {
+    .footer-grid {
+      grid-template-columns: 1fr;
+    }
+    .map-container iframe {
+      height: 200px;
+    }
+  }
+</style>

@@ -1,0 +1,80 @@
+---
+interface Props {
+  href?: string;
+  type?: "button" | "submit" | "reset";
+  variant?: "primary" | "secondary" | "shop";
+  class?: string;
+  [key: string]: any;
+}
+
+const {
+  href,
+  type = "button",
+  variant = "primary",
+  class: className,
+  ...rest
+} = Astro.props;
+
+const Tag = href ? "a" : "button";
+---
+
+<Tag
+  href={href}
+  type={href ? undefined : type}
+  class:list={["btn", `btn-${variant}`, className]}
+  {...rest}
+>
+  <slot />
+</Tag>
+
+<style>
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 15px 40px;
+    font-weight: 500;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    text-decoration: none;
+    background: transparent;
+    border: 2px solid var(--dark);
+    color: var(--dark);
+  }
+
+  /* Primary (Default) - Dark Border/Text */
+  .btn-primary {
+    border-color: var(--dark);
+    color: var(--dark);
+  }
+
+  /* Secondary - White Border/Text (for dark backgrounds) */
+  .btn-secondary {
+    border-color: #fff;
+    color: #fff;
+  }
+
+  /* Shop - Red Background */
+  .btn-shop {
+    background: var(--red);
+    border-color: var(--red);
+    color: #fff !important;
+  }
+  .btn-shop:hover {
+    background: #aa0000;
+    border-color: #aa0000;
+  }
+
+  /* Hover Effects */
+  .btn:not(.btn-shop):hover {
+    background: gold !important;
+    border-color: gold !important;
+    color: #1a1a1a !important;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 30px rgba(255, 215, 0, 0.4);
+  }
+</style>
